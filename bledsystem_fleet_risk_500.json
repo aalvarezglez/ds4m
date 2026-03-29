@@ -1,0 +1,5002 @@
+[
+  {
+    "geohash_tramo": "cv35_k0_0",
+    "risk_tramo_idx": 0.44,
+    "frenadas_emergencia_pct": 8.9,
+    "aceleracion_lateral_g": 0.26,
+    "consumo_kwh_km": 2.55,
+    "cav_readiness_score": 4.9,
+    "vehicles_contrib": 225,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k0_1",
+    "risk_tramo_idx": 0.94,
+    "frenadas_emergencia_pct": 7,
+    "aceleracion_lateral_g": 0.54,
+    "consumo_kwh_km": 2.45,
+    "cav_readiness_score": 4.8,
+    "vehicles_contrib": 221,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k0_2",
+    "risk_tramo_idx": 0.75,
+    "frenadas_emergencia_pct": 4.4,
+    "aceleracion_lateral_g": 0.79,
+    "consumo_kwh_km": 1.27,
+    "cav_readiness_score": 9.2,
+    "vehicles_contrib": 285,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k0_3",
+    "risk_tramo_idx": 0.63,
+    "frenadas_emergencia_pct": 10.2,
+    "aceleracion_lateral_g": 0.68,
+    "consumo_kwh_km": 2.09,
+    "cav_readiness_score": 4.8,
+    "vehicles_contrib": 50,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k0_4",
+    "risk_tramo_idx": 0.25,
+    "frenadas_emergencia_pct": 8.7,
+    "aceleracion_lateral_g": 0.74,
+    "consumo_kwh_km": 2.19,
+    "cav_readiness_score": 4.9,
+    "vehicles_contrib": 181,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k0_5",
+    "risk_tramo_idx": 0.25,
+    "frenadas_emergencia_pct": 2.7,
+    "aceleracion_lateral_g": 0.63,
+    "consumo_kwh_km": 2.24,
+    "cav_readiness_score": 8.2,
+    "vehicles_contrib": 155,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k0_6",
+    "risk_tramo_idx": 0.17,
+    "frenadas_emergencia_pct": 11.4,
+    "aceleracion_lateral_g": 0.65,
+    "consumo_kwh_km": 2.71,
+    "cav_readiness_score": 6.1,
+    "vehicles_contrib": 209,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k0_7",
+    "risk_tramo_idx": 0.86,
+    "frenadas_emergencia_pct": 10.3,
+    "aceleracion_lateral_g": 0.77,
+    "consumo_kwh_km": 2.59,
+    "cav_readiness_score": 8.3,
+    "vehicles_contrib": 94,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k0_8",
+    "risk_tramo_idx": 0.64,
+    "frenadas_emergencia_pct": 11.8,
+    "aceleracion_lateral_g": 0.31,
+    "consumo_kwh_km": 2.78,
+    "cav_readiness_score": 3.5,
+    "vehicles_contrib": 119,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k0_9",
+    "risk_tramo_idx": 0.73,
+    "frenadas_emergencia_pct": 9.2,
+    "aceleracion_lateral_g": 0.5,
+    "consumo_kwh_km": 3.19,
+    "cav_readiness_score": 6.4,
+    "vehicles_contrib": 118,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k1_0",
+    "risk_tramo_idx": 0.14,
+    "frenadas_emergencia_pct": 7.9,
+    "aceleracion_lateral_g": 0.29,
+    "consumo_kwh_km": 3.31,
+    "cav_readiness_score": 3.3,
+    "vehicles_contrib": 162,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k1_1",
+    "risk_tramo_idx": 0.95,
+    "frenadas_emergencia_pct": 5.7,
+    "aceleracion_lateral_g": 0.88,
+    "consumo_kwh_km": 3.07,
+    "cav_readiness_score": 3.5,
+    "vehicles_contrib": 219,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k1_2",
+    "risk_tramo_idx": 0.84,
+    "frenadas_emergencia_pct": 11.6,
+    "aceleracion_lateral_g": 0.85,
+    "consumo_kwh_km": 3.68,
+    "cav_readiness_score": 9.2,
+    "vehicles_contrib": 127,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k1_3",
+    "risk_tramo_idx": 0.3,
+    "frenadas_emergencia_pct": 10.8,
+    "aceleracion_lateral_g": 0.15,
+    "consumo_kwh_km": 1.25,
+    "cav_readiness_score": 4,
+    "vehicles_contrib": 127,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k1_4",
+    "risk_tramo_idx": 0.28,
+    "frenadas_emergencia_pct": 1.3,
+    "aceleracion_lateral_g": 0.66,
+    "consumo_kwh_km": 1.71,
+    "cav_readiness_score": 6.7,
+    "vehicles_contrib": 159,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k1_5",
+    "risk_tramo_idx": 0.28,
+    "frenadas_emergencia_pct": 1.1,
+    "aceleracion_lateral_g": 0.83,
+    "consumo_kwh_km": 1.22,
+    "cav_readiness_score": 5.9,
+    "vehicles_contrib": 271,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k1_6",
+    "risk_tramo_idx": 0.38,
+    "frenadas_emergencia_pct": 5.2,
+    "aceleracion_lateral_g": 0.26,
+    "consumo_kwh_km": 2.88,
+    "cav_readiness_score": 5.4,
+    "vehicles_contrib": 142,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k1_7",
+    "risk_tramo_idx": 0.57,
+    "frenadas_emergencia_pct": 10.2,
+    "aceleracion_lateral_g": 0.56,
+    "consumo_kwh_km": 3.53,
+    "cav_readiness_score": 9.1,
+    "vehicles_contrib": 118,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k1_8",
+    "risk_tramo_idx": 0.49,
+    "frenadas_emergencia_pct": 12.3,
+    "aceleracion_lateral_g": 0.82,
+    "consumo_kwh_km": 1.83,
+    "cav_readiness_score": 3.2,
+    "vehicles_contrib": 193,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k1_9",
+    "risk_tramo_idx": 0.37,
+    "frenadas_emergencia_pct": 2.5,
+    "aceleracion_lateral_g": 0.15,
+    "consumo_kwh_km": 3.61,
+    "cav_readiness_score": 7.5,
+    "vehicles_contrib": 109,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k2_0",
+    "risk_tramo_idx": 0.65,
+    "frenadas_emergencia_pct": 7.7,
+    "aceleracion_lateral_g": 0.66,
+    "consumo_kwh_km": 1.36,
+    "cav_readiness_score": 9.6,
+    "vehicles_contrib": 84,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k2_1",
+    "risk_tramo_idx": 0.24,
+    "frenadas_emergencia_pct": 5.2,
+    "aceleracion_lateral_g": 0.35,
+    "consumo_kwh_km": 3.63,
+    "cav_readiness_score": 6.9,
+    "vehicles_contrib": 113,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k2_2",
+    "risk_tramo_idx": 0.37,
+    "frenadas_emergencia_pct": 12.1,
+    "aceleracion_lateral_g": 0.83,
+    "consumo_kwh_km": 2.11,
+    "cav_readiness_score": 9.4,
+    "vehicles_contrib": 233,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k2_3",
+    "risk_tramo_idx": 0.44,
+    "frenadas_emergencia_pct": 10.6,
+    "aceleracion_lateral_g": 0.87,
+    "consumo_kwh_km": 1.46,
+    "cav_readiness_score": 3.5,
+    "vehicles_contrib": 115,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k2_4",
+    "risk_tramo_idx": 0.51,
+    "frenadas_emergencia_pct": 10.5,
+    "aceleracion_lateral_g": 0.85,
+    "consumo_kwh_km": 2.46,
+    "cav_readiness_score": 5.9,
+    "vehicles_contrib": 59,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k2_5",
+    "risk_tramo_idx": 0.8,
+    "frenadas_emergencia_pct": 6.2,
+    "aceleracion_lateral_g": 0.49,
+    "consumo_kwh_km": 1.87,
+    "cav_readiness_score": 4.8,
+    "vehicles_contrib": 221,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k2_6",
+    "risk_tramo_idx": 0.29,
+    "frenadas_emergencia_pct": 5.6,
+    "aceleracion_lateral_g": 0.78,
+    "consumo_kwh_km": 1.94,
+    "cav_readiness_score": 8,
+    "vehicles_contrib": 284,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k2_7",
+    "risk_tramo_idx": 0.56,
+    "frenadas_emergencia_pct": 4,
+    "aceleracion_lateral_g": 0.77,
+    "consumo_kwh_km": 2,
+    "cav_readiness_score": 9.7,
+    "vehicles_contrib": 235,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k2_8",
+    "risk_tramo_idx": 0.63,
+    "frenadas_emergencia_pct": 1.5,
+    "aceleracion_lateral_g": 0.37,
+    "consumo_kwh_km": 3.29,
+    "cav_readiness_score": 4.8,
+    "vehicles_contrib": 77,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k2_9",
+    "risk_tramo_idx": 0.16,
+    "frenadas_emergencia_pct": 10.8,
+    "aceleracion_lateral_g": 0.76,
+    "consumo_kwh_km": 2.6,
+    "cav_readiness_score": 7.5,
+    "vehicles_contrib": 254,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k3_0",
+    "risk_tramo_idx": 0.64,
+    "frenadas_emergencia_pct": 10.2,
+    "aceleracion_lateral_g": 0.15,
+    "consumo_kwh_km": 2.01,
+    "cav_readiness_score": 4.4,
+    "vehicles_contrib": 160,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k3_1",
+    "risk_tramo_idx": 0.27,
+    "frenadas_emergencia_pct": 12.4,
+    "aceleracion_lateral_g": 0.58,
+    "consumo_kwh_km": 2.79,
+    "cav_readiness_score": 6.9,
+    "vehicles_contrib": 270,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k3_2",
+    "risk_tramo_idx": 0.18,
+    "frenadas_emergencia_pct": 12.4,
+    "aceleracion_lateral_g": 0.3,
+    "consumo_kwh_km": 3.06,
+    "cav_readiness_score": 6.2,
+    "vehicles_contrib": 68,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k3_3",
+    "risk_tramo_idx": 0.94,
+    "frenadas_emergencia_pct": 7.2,
+    "aceleracion_lateral_g": 0.21,
+    "consumo_kwh_km": 1.91,
+    "cav_readiness_score": 9.6,
+    "vehicles_contrib": 139,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k3_4",
+    "risk_tramo_idx": 0.95,
+    "frenadas_emergencia_pct": 9.7,
+    "aceleracion_lateral_g": 0.18,
+    "consumo_kwh_km": 2.28,
+    "cav_readiness_score": 7.2,
+    "vehicles_contrib": 260,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k3_5",
+    "risk_tramo_idx": 0.82,
+    "frenadas_emergencia_pct": 11.8,
+    "aceleracion_lateral_g": 0.66,
+    "consumo_kwh_km": 1.52,
+    "cav_readiness_score": 5.4,
+    "vehicles_contrib": 217,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k3_6",
+    "risk_tramo_idx": 0.38,
+    "frenadas_emergencia_pct": 10.7,
+    "aceleracion_lateral_g": 0.38,
+    "consumo_kwh_km": 1.67,
+    "cav_readiness_score": 3.9,
+    "vehicles_contrib": 113,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k3_7",
+    "risk_tramo_idx": 0.2,
+    "frenadas_emergencia_pct": 3.7,
+    "aceleracion_lateral_g": 0.68,
+    "consumo_kwh_km": 2.97,
+    "cav_readiness_score": 4.1,
+    "vehicles_contrib": 100,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k3_8",
+    "risk_tramo_idx": 0.71,
+    "frenadas_emergencia_pct": 6,
+    "aceleracion_lateral_g": 0.17,
+    "consumo_kwh_km": 1.67,
+    "cav_readiness_score": 4.6,
+    "vehicles_contrib": 184,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k3_9",
+    "risk_tramo_idx": 0.5,
+    "frenadas_emergencia_pct": 2.3,
+    "aceleracion_lateral_g": 0.36,
+    "consumo_kwh_km": 2.57,
+    "cav_readiness_score": 4.8,
+    "vehicles_contrib": 88,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k4_0",
+    "risk_tramo_idx": 0.22,
+    "frenadas_emergencia_pct": 11.9,
+    "aceleracion_lateral_g": 0.54,
+    "consumo_kwh_km": 3.04,
+    "cav_readiness_score": 8.8,
+    "vehicles_contrib": 110,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k4_1",
+    "risk_tramo_idx": 0.55,
+    "frenadas_emergencia_pct": 7.8,
+    "aceleracion_lateral_g": 0.73,
+    "consumo_kwh_km": 1.48,
+    "cav_readiness_score": 6.9,
+    "vehicles_contrib": 172,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k4_2",
+    "risk_tramo_idx": 0.15,
+    "frenadas_emergencia_pct": 3.5,
+    "aceleracion_lateral_g": 0.37,
+    "consumo_kwh_km": 2.68,
+    "cav_readiness_score": 6.6,
+    "vehicles_contrib": 67,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k4_3",
+    "risk_tramo_idx": 0.9,
+    "frenadas_emergencia_pct": 8.6,
+    "aceleracion_lateral_g": 0.6,
+    "consumo_kwh_km": 1.87,
+    "cav_readiness_score": 3.9,
+    "vehicles_contrib": 254,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k4_4",
+    "risk_tramo_idx": 0.34,
+    "frenadas_emergencia_pct": 8,
+    "aceleracion_lateral_g": 0.8,
+    "consumo_kwh_km": 3.7,
+    "cav_readiness_score": 8.9,
+    "vehicles_contrib": 250,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k4_5",
+    "risk_tramo_idx": 0.69,
+    "frenadas_emergencia_pct": 5,
+    "aceleracion_lateral_g": 0.59,
+    "consumo_kwh_km": 2.46,
+    "cav_readiness_score": 7.9,
+    "vehicles_contrib": 240,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k4_6",
+    "risk_tramo_idx": 0.39,
+    "frenadas_emergencia_pct": 2.1,
+    "aceleracion_lateral_g": 0.3,
+    "consumo_kwh_km": 3.3,
+    "cav_readiness_score": 3.6,
+    "vehicles_contrib": 215,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k4_7",
+    "risk_tramo_idx": 0.57,
+    "frenadas_emergencia_pct": 8.6,
+    "aceleracion_lateral_g": 0.14,
+    "consumo_kwh_km": 2.63,
+    "cav_readiness_score": 7.8,
+    "vehicles_contrib": 198,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k4_8",
+    "risk_tramo_idx": 0.59,
+    "frenadas_emergencia_pct": 6.8,
+    "aceleracion_lateral_g": 0.79,
+    "consumo_kwh_km": 1.31,
+    "cav_readiness_score": 6.7,
+    "vehicles_contrib": 81,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k4_9",
+    "risk_tramo_idx": 0.28,
+    "frenadas_emergencia_pct": 9.8,
+    "aceleracion_lateral_g": 0.14,
+    "consumo_kwh_km": 2.85,
+    "cav_readiness_score": 3.6,
+    "vehicles_contrib": 230,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k5_0",
+    "risk_tramo_idx": 0.95,
+    "frenadas_emergencia_pct": 6.8,
+    "aceleracion_lateral_g": 0.79,
+    "consumo_kwh_km": 3.67,
+    "cav_readiness_score": 6.2,
+    "vehicles_contrib": 76,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k5_1",
+    "risk_tramo_idx": 0.79,
+    "frenadas_emergencia_pct": 10.7,
+    "aceleracion_lateral_g": 0.53,
+    "consumo_kwh_km": 2.76,
+    "cav_readiness_score": 6.3,
+    "vehicles_contrib": 103,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k5_2",
+    "risk_tramo_idx": 0.93,
+    "frenadas_emergencia_pct": 7.2,
+    "aceleracion_lateral_g": 0.84,
+    "consumo_kwh_km": 3.33,
+    "cav_readiness_score": 4.2,
+    "vehicles_contrib": 268,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k5_3",
+    "risk_tramo_idx": 0.89,
+    "frenadas_emergencia_pct": 7.3,
+    "aceleracion_lateral_g": 0.74,
+    "consumo_kwh_km": 3.5,
+    "cav_readiness_score": 9.4,
+    "vehicles_contrib": 93,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k5_4",
+    "risk_tramo_idx": 0.63,
+    "frenadas_emergencia_pct": 11,
+    "aceleracion_lateral_g": 0.89,
+    "consumo_kwh_km": 1.79,
+    "cav_readiness_score": 8.8,
+    "vehicles_contrib": 209,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k5_5",
+    "risk_tramo_idx": 0.91,
+    "frenadas_emergencia_pct": 5.5,
+    "aceleracion_lateral_g": 0.39,
+    "consumo_kwh_km": 1.75,
+    "cav_readiness_score": 7.6,
+    "vehicles_contrib": 65,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k5_6",
+    "risk_tramo_idx": 0.2,
+    "frenadas_emergencia_pct": 2.4,
+    "aceleracion_lateral_g": 0.71,
+    "consumo_kwh_km": 2.79,
+    "cav_readiness_score": 6.2,
+    "vehicles_contrib": 160,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k5_7",
+    "risk_tramo_idx": 0.29,
+    "frenadas_emergencia_pct": 1.1,
+    "aceleracion_lateral_g": 0.43,
+    "consumo_kwh_km": 2.27,
+    "cav_readiness_score": 5.9,
+    "vehicles_contrib": 54,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k5_8",
+    "risk_tramo_idx": 0.16,
+    "frenadas_emergencia_pct": 9.6,
+    "aceleracion_lateral_g": 0.49,
+    "consumo_kwh_km": 3.38,
+    "cav_readiness_score": 7.5,
+    "vehicles_contrib": 72,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k5_9",
+    "risk_tramo_idx": 0.4,
+    "frenadas_emergencia_pct": 8,
+    "aceleracion_lateral_g": 0.6,
+    "consumo_kwh_km": 3.54,
+    "cav_readiness_score": 6.8,
+    "vehicles_contrib": 159,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k6_0",
+    "risk_tramo_idx": 0.45,
+    "frenadas_emergencia_pct": 9,
+    "aceleracion_lateral_g": 0.79,
+    "consumo_kwh_km": 2.12,
+    "cav_readiness_score": 3.5,
+    "vehicles_contrib": 278,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k6_1",
+    "risk_tramo_idx": 0.35,
+    "frenadas_emergencia_pct": 3.3,
+    "aceleracion_lateral_g": 0.88,
+    "consumo_kwh_km": 1.82,
+    "cav_readiness_score": 6.5,
+    "vehicles_contrib": 117,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k6_2",
+    "risk_tramo_idx": 0.83,
+    "frenadas_emergencia_pct": 2.4,
+    "aceleracion_lateral_g": 0.71,
+    "consumo_kwh_km": 3.23,
+    "cav_readiness_score": 8.5,
+    "vehicles_contrib": 76,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k6_3",
+    "risk_tramo_idx": 0.43,
+    "frenadas_emergencia_pct": 1,
+    "aceleracion_lateral_g": 0.44,
+    "consumo_kwh_km": 1.91,
+    "cav_readiness_score": 6.2,
+    "vehicles_contrib": 181,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k6_4",
+    "risk_tramo_idx": 0.36,
+    "frenadas_emergencia_pct": 4.9,
+    "aceleracion_lateral_g": 0.44,
+    "consumo_kwh_km": 3.34,
+    "cav_readiness_score": 3.4,
+    "vehicles_contrib": 113,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k6_5",
+    "risk_tramo_idx": 0.59,
+    "frenadas_emergencia_pct": 7.6,
+    "aceleracion_lateral_g": 0.69,
+    "consumo_kwh_km": 2.3,
+    "cav_readiness_score": 8.4,
+    "vehicles_contrib": 111,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k6_6",
+    "risk_tramo_idx": 0.24,
+    "frenadas_emergencia_pct": 5.4,
+    "aceleracion_lateral_g": 0.3,
+    "consumo_kwh_km": 2.94,
+    "cav_readiness_score": 4.4,
+    "vehicles_contrib": 82,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k6_7",
+    "risk_tramo_idx": 0.81,
+    "frenadas_emergencia_pct": 5.9,
+    "aceleracion_lateral_g": 0.21,
+    "consumo_kwh_km": 1.45,
+    "cav_readiness_score": 4.8,
+    "vehicles_contrib": 71,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k6_8",
+    "risk_tramo_idx": 0.18,
+    "frenadas_emergencia_pct": 11.3,
+    "aceleracion_lateral_g": 0.39,
+    "consumo_kwh_km": 2.82,
+    "cav_readiness_score": 4.2,
+    "vehicles_contrib": 83,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k6_9",
+    "risk_tramo_idx": 0.97,
+    "frenadas_emergencia_pct": 4.8,
+    "aceleracion_lateral_g": 0.34,
+    "consumo_kwh_km": 2.37,
+    "cav_readiness_score": 5.3,
+    "vehicles_contrib": 47,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k7_0",
+    "risk_tramo_idx": 0.78,
+    "frenadas_emergencia_pct": 6.8,
+    "aceleracion_lateral_g": 0.35,
+    "consumo_kwh_km": 2.73,
+    "cav_readiness_score": 8.2,
+    "vehicles_contrib": 189,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k7_1",
+    "risk_tramo_idx": 0.29,
+    "frenadas_emergencia_pct": 9.9,
+    "aceleracion_lateral_g": 0.3,
+    "consumo_kwh_km": 1.64,
+    "cav_readiness_score": 6.6,
+    "vehicles_contrib": 83,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k7_2",
+    "risk_tramo_idx": 0.12,
+    "frenadas_emergencia_pct": 5.4,
+    "aceleracion_lateral_g": 0.15,
+    "consumo_kwh_km": 3.12,
+    "cav_readiness_score": 4.5,
+    "vehicles_contrib": 187,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k7_3",
+    "risk_tramo_idx": 0.82,
+    "frenadas_emergencia_pct": 8,
+    "aceleracion_lateral_g": 0.13,
+    "consumo_kwh_km": 3.44,
+    "cav_readiness_score": 9,
+    "vehicles_contrib": 278,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k7_4",
+    "risk_tramo_idx": 0.73,
+    "frenadas_emergencia_pct": 10.8,
+    "aceleracion_lateral_g": 0.88,
+    "consumo_kwh_km": 1.76,
+    "cav_readiness_score": 9,
+    "vehicles_contrib": 182,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k7_5",
+    "risk_tramo_idx": 0.75,
+    "frenadas_emergencia_pct": 11.8,
+    "aceleracion_lateral_g": 0.45,
+    "consumo_kwh_km": 1.45,
+    "cav_readiness_score": 8.9,
+    "vehicles_contrib": 179,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k7_6",
+    "risk_tramo_idx": 0.78,
+    "frenadas_emergencia_pct": 2.5,
+    "aceleracion_lateral_g": 0.42,
+    "consumo_kwh_km": 1.26,
+    "cav_readiness_score": 4.7,
+    "vehicles_contrib": 234,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k7_7",
+    "risk_tramo_idx": 0.18,
+    "frenadas_emergencia_pct": 11.5,
+    "aceleracion_lateral_g": 0.64,
+    "consumo_kwh_km": 2.87,
+    "cav_readiness_score": 6.1,
+    "vehicles_contrib": 174,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k7_8",
+    "risk_tramo_idx": 0.43,
+    "frenadas_emergencia_pct": 6.5,
+    "aceleracion_lateral_g": 0.29,
+    "consumo_kwh_km": 2.78,
+    "cav_readiness_score": 9.7,
+    "vehicles_contrib": 247,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k7_9",
+    "risk_tramo_idx": 0.22,
+    "frenadas_emergencia_pct": 3.8,
+    "aceleracion_lateral_g": 0.85,
+    "consumo_kwh_km": 2.62,
+    "cav_readiness_score": 8.3,
+    "vehicles_contrib": 173,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k8_0",
+    "risk_tramo_idx": 0.86,
+    "frenadas_emergencia_pct": 6.1,
+    "aceleracion_lateral_g": 0.73,
+    "consumo_kwh_km": 1.8,
+    "cav_readiness_score": 3.3,
+    "vehicles_contrib": 47,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k8_1",
+    "risk_tramo_idx": 0.66,
+    "frenadas_emergencia_pct": 12.2,
+    "aceleracion_lateral_g": 0.19,
+    "consumo_kwh_km": 2.22,
+    "cav_readiness_score": 3.5,
+    "vehicles_contrib": 210,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k8_2",
+    "risk_tramo_idx": 0.4,
+    "frenadas_emergencia_pct": 6.5,
+    "aceleracion_lateral_g": 0.44,
+    "consumo_kwh_km": 2.75,
+    "cav_readiness_score": 6.2,
+    "vehicles_contrib": 81,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k8_3",
+    "risk_tramo_idx": 0.17,
+    "frenadas_emergencia_pct": 4.6,
+    "aceleracion_lateral_g": 0.8,
+    "consumo_kwh_km": 2.49,
+    "cav_readiness_score": 9.2,
+    "vehicles_contrib": 240,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k8_4",
+    "risk_tramo_idx": 0.39,
+    "frenadas_emergencia_pct": 8.1,
+    "aceleracion_lateral_g": 0.85,
+    "consumo_kwh_km": 3.77,
+    "cav_readiness_score": 6.7,
+    "vehicles_contrib": 237,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k8_5",
+    "risk_tramo_idx": 0.4,
+    "frenadas_emergencia_pct": 3.6,
+    "aceleracion_lateral_g": 0.48,
+    "consumo_kwh_km": 1.55,
+    "cav_readiness_score": 6.4,
+    "vehicles_contrib": 150,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k8_6",
+    "risk_tramo_idx": 0.75,
+    "frenadas_emergencia_pct": 1.7,
+    "aceleracion_lateral_g": 0.59,
+    "consumo_kwh_km": 3.01,
+    "cav_readiness_score": 3.8,
+    "vehicles_contrib": 69,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k8_7",
+    "risk_tramo_idx": 0.67,
+    "frenadas_emergencia_pct": 2.3,
+    "aceleracion_lateral_g": 0.25,
+    "consumo_kwh_km": 2.25,
+    "cav_readiness_score": 7.5,
+    "vehicles_contrib": 55,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k8_8",
+    "risk_tramo_idx": 0.88,
+    "frenadas_emergencia_pct": 2.3,
+    "aceleracion_lateral_g": 0.88,
+    "consumo_kwh_km": 2.31,
+    "cav_readiness_score": 8.6,
+    "vehicles_contrib": 80,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k8_9",
+    "risk_tramo_idx": 0.53,
+    "frenadas_emergencia_pct": 2.6,
+    "aceleracion_lateral_g": 0.3,
+    "consumo_kwh_km": 3.07,
+    "cav_readiness_score": 5.6,
+    "vehicles_contrib": 220,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k9_0",
+    "risk_tramo_idx": 0.22,
+    "frenadas_emergencia_pct": 2.4,
+    "aceleracion_lateral_g": 0.85,
+    "consumo_kwh_km": 3,
+    "cav_readiness_score": 8.3,
+    "vehicles_contrib": 252,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k9_1",
+    "risk_tramo_idx": 0.73,
+    "frenadas_emergencia_pct": 8.2,
+    "aceleracion_lateral_g": 0.62,
+    "consumo_kwh_km": 3.78,
+    "cav_readiness_score": 9.6,
+    "vehicles_contrib": 174,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k9_2",
+    "risk_tramo_idx": 0.77,
+    "frenadas_emergencia_pct": 2.9,
+    "aceleracion_lateral_g": 0.59,
+    "consumo_kwh_km": 1.53,
+    "cav_readiness_score": 4.5,
+    "vehicles_contrib": 50,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k9_3",
+    "risk_tramo_idx": 0.6,
+    "frenadas_emergencia_pct": 4.8,
+    "aceleracion_lateral_g": 0.51,
+    "consumo_kwh_km": 1.47,
+    "cav_readiness_score": 6.6,
+    "vehicles_contrib": 204,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k9_4",
+    "risk_tramo_idx": 0.78,
+    "frenadas_emergencia_pct": 11.2,
+    "aceleracion_lateral_g": 0.3,
+    "consumo_kwh_km": 3.08,
+    "cav_readiness_score": 5,
+    "vehicles_contrib": 269,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k9_5",
+    "risk_tramo_idx": 0.54,
+    "frenadas_emergencia_pct": 6.3,
+    "aceleracion_lateral_g": 0.26,
+    "consumo_kwh_km": 2.7,
+    "cav_readiness_score": 8.4,
+    "vehicles_contrib": 148,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k9_6",
+    "risk_tramo_idx": 0.57,
+    "frenadas_emergencia_pct": 8.5,
+    "aceleracion_lateral_g": 0.29,
+    "consumo_kwh_km": 1.91,
+    "cav_readiness_score": 7,
+    "vehicles_contrib": 121,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k9_7",
+    "risk_tramo_idx": 0.49,
+    "frenadas_emergencia_pct": 2.8,
+    "aceleracion_lateral_g": 0.26,
+    "consumo_kwh_km": 1.41,
+    "cav_readiness_score": 7.4,
+    "vehicles_contrib": 145,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k9_8",
+    "risk_tramo_idx": 0.14,
+    "frenadas_emergencia_pct": 3,
+    "aceleracion_lateral_g": 0.72,
+    "consumo_kwh_km": 1.42,
+    "cav_readiness_score": 8.4,
+    "vehicles_contrib": 118,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k9_9",
+    "risk_tramo_idx": 0.21,
+    "frenadas_emergencia_pct": 1.3,
+    "aceleracion_lateral_g": 0.39,
+    "consumo_kwh_km": 3.52,
+    "cav_readiness_score": 5.8,
+    "vehicles_contrib": 49,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k10_0",
+    "risk_tramo_idx": 0.15,
+    "frenadas_emergencia_pct": 2.8,
+    "aceleracion_lateral_g": 0.16,
+    "consumo_kwh_km": 1.7,
+    "cav_readiness_score": 9.2,
+    "vehicles_contrib": 188,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k10_1",
+    "risk_tramo_idx": 0.67,
+    "frenadas_emergencia_pct": 4,
+    "aceleracion_lateral_g": 0.87,
+    "consumo_kwh_km": 2.04,
+    "cav_readiness_score": 6.7,
+    "vehicles_contrib": 234,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k10_2",
+    "risk_tramo_idx": 0.39,
+    "frenadas_emergencia_pct": 2.9,
+    "aceleracion_lateral_g": 0.8,
+    "consumo_kwh_km": 1.79,
+    "cav_readiness_score": 4.2,
+    "vehicles_contrib": 251,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k10_3",
+    "risk_tramo_idx": 0.56,
+    "frenadas_emergencia_pct": 1.8,
+    "aceleracion_lateral_g": 0.83,
+    "consumo_kwh_km": 2.12,
+    "cav_readiness_score": 7.8,
+    "vehicles_contrib": 219,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k10_4",
+    "risk_tramo_idx": 0.9,
+    "frenadas_emergencia_pct": 2.2,
+    "aceleracion_lateral_g": 0.89,
+    "consumo_kwh_km": 1.38,
+    "cav_readiness_score": 8.4,
+    "vehicles_contrib": 270,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k10_5",
+    "risk_tramo_idx": 0.33,
+    "frenadas_emergencia_pct": 6.1,
+    "aceleracion_lateral_g": 0.25,
+    "consumo_kwh_km": 2.55,
+    "cav_readiness_score": 5.2,
+    "vehicles_contrib": 80,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k10_6",
+    "risk_tramo_idx": 0.47,
+    "frenadas_emergencia_pct": 3.2,
+    "aceleracion_lateral_g": 0.43,
+    "consumo_kwh_km": 1.38,
+    "cav_readiness_score": 8.8,
+    "vehicles_contrib": 91,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k10_7",
+    "risk_tramo_idx": 0.77,
+    "frenadas_emergencia_pct": 5,
+    "aceleracion_lateral_g": 0.7,
+    "consumo_kwh_km": 3.28,
+    "cav_readiness_score": 9.2,
+    "vehicles_contrib": 107,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k10_8",
+    "risk_tramo_idx": 0.32,
+    "frenadas_emergencia_pct": 6.6,
+    "aceleracion_lateral_g": 0.66,
+    "consumo_kwh_km": 1.81,
+    "cav_readiness_score": 5,
+    "vehicles_contrib": 129,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k10_9",
+    "risk_tramo_idx": 0.19,
+    "frenadas_emergencia_pct": 8.8,
+    "aceleracion_lateral_g": 0.24,
+    "consumo_kwh_km": 2.6,
+    "cav_readiness_score": 9.7,
+    "vehicles_contrib": 169,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k11_0",
+    "risk_tramo_idx": 0.37,
+    "frenadas_emergencia_pct": 1.3,
+    "aceleracion_lateral_g": 0.75,
+    "consumo_kwh_km": 3.49,
+    "cav_readiness_score": 4,
+    "vehicles_contrib": 148,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k11_1",
+    "risk_tramo_idx": 0.26,
+    "frenadas_emergencia_pct": 10.1,
+    "aceleracion_lateral_g": 0.29,
+    "consumo_kwh_km": 2.89,
+    "cav_readiness_score": 4.5,
+    "vehicles_contrib": 62,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k11_2",
+    "risk_tramo_idx": 0.92,
+    "frenadas_emergencia_pct": 8.1,
+    "aceleracion_lateral_g": 0.29,
+    "consumo_kwh_km": 2.59,
+    "cav_readiness_score": 4.3,
+    "vehicles_contrib": 112,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k11_3",
+    "risk_tramo_idx": 0.81,
+    "frenadas_emergencia_pct": 1.7,
+    "aceleracion_lateral_g": 0.53,
+    "consumo_kwh_km": 2.04,
+    "cav_readiness_score": 9.1,
+    "vehicles_contrib": 214,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k11_4",
+    "risk_tramo_idx": 0.66,
+    "frenadas_emergencia_pct": 10.9,
+    "aceleracion_lateral_g": 0.58,
+    "consumo_kwh_km": 2.07,
+    "cav_readiness_score": 7.5,
+    "vehicles_contrib": 191,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k11_5",
+    "risk_tramo_idx": 0.87,
+    "frenadas_emergencia_pct": 11.5,
+    "aceleracion_lateral_g": 0.57,
+    "consumo_kwh_km": 2.94,
+    "cav_readiness_score": 4.1,
+    "vehicles_contrib": 165,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k11_6",
+    "risk_tramo_idx": 0.81,
+    "frenadas_emergencia_pct": 1.5,
+    "aceleracion_lateral_g": 0.19,
+    "consumo_kwh_km": 3.78,
+    "cav_readiness_score": 6.1,
+    "vehicles_contrib": 208,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k11_7",
+    "risk_tramo_idx": 0.28,
+    "frenadas_emergencia_pct": 4,
+    "aceleracion_lateral_g": 0.8,
+    "consumo_kwh_km": 2.92,
+    "cav_readiness_score": 7.2,
+    "vehicles_contrib": 280,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k11_8",
+    "risk_tramo_idx": 0.89,
+    "frenadas_emergencia_pct": 10.2,
+    "aceleracion_lateral_g": 0.32,
+    "consumo_kwh_km": 2.65,
+    "cav_readiness_score": 3.7,
+    "vehicles_contrib": 170,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k11_9",
+    "risk_tramo_idx": 0.58,
+    "frenadas_emergencia_pct": 9.5,
+    "aceleracion_lateral_g": 0.22,
+    "consumo_kwh_km": 3.1,
+    "cav_readiness_score": 9,
+    "vehicles_contrib": 190,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k12_0",
+    "risk_tramo_idx": 0.81,
+    "frenadas_emergencia_pct": 2.9,
+    "aceleracion_lateral_g": 0.8,
+    "consumo_kwh_km": 2.41,
+    "cav_readiness_score": 8.5,
+    "vehicles_contrib": 148,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k12_1",
+    "risk_tramo_idx": 0.89,
+    "frenadas_emergencia_pct": 3.2,
+    "aceleracion_lateral_g": 0.86,
+    "consumo_kwh_km": 1.36,
+    "cav_readiness_score": 6.5,
+    "vehicles_contrib": 234,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k12_2",
+    "risk_tramo_idx": 0.39,
+    "frenadas_emergencia_pct": 5.1,
+    "aceleracion_lateral_g": 0.78,
+    "consumo_kwh_km": 2.66,
+    "cav_readiness_score": 9.6,
+    "vehicles_contrib": 112,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k12_3",
+    "risk_tramo_idx": 0.21,
+    "frenadas_emergencia_pct": 6.4,
+    "aceleracion_lateral_g": 0.74,
+    "consumo_kwh_km": 3.69,
+    "cav_readiness_score": 5.9,
+    "vehicles_contrib": 240,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k12_4",
+    "risk_tramo_idx": 0.32,
+    "frenadas_emergencia_pct": 8,
+    "aceleracion_lateral_g": 0.62,
+    "consumo_kwh_km": 1.66,
+    "cav_readiness_score": 9.7,
+    "vehicles_contrib": 264,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k12_5",
+    "risk_tramo_idx": 0.49,
+    "frenadas_emergencia_pct": 5.1,
+    "aceleracion_lateral_g": 0.54,
+    "consumo_kwh_km": 2.99,
+    "cav_readiness_score": 7.6,
+    "vehicles_contrib": 59,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k12_6",
+    "risk_tramo_idx": 0.82,
+    "frenadas_emergencia_pct": 6.2,
+    "aceleracion_lateral_g": 0.19,
+    "consumo_kwh_km": 1.72,
+    "cav_readiness_score": 7.4,
+    "vehicles_contrib": 230,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k12_7",
+    "risk_tramo_idx": 0.86,
+    "frenadas_emergencia_pct": 9.5,
+    "aceleracion_lateral_g": 0.43,
+    "consumo_kwh_km": 2.59,
+    "cav_readiness_score": 4.2,
+    "vehicles_contrib": 157,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k12_8",
+    "risk_tramo_idx": 0.13,
+    "frenadas_emergencia_pct": 1.2,
+    "aceleracion_lateral_g": 0.41,
+    "consumo_kwh_km": 1.45,
+    "cav_readiness_score": 9,
+    "vehicles_contrib": 205,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k12_9",
+    "risk_tramo_idx": 0.56,
+    "frenadas_emergencia_pct": 3.7,
+    "aceleracion_lateral_g": 0.32,
+    "consumo_kwh_km": 2.37,
+    "cav_readiness_score": 6,
+    "vehicles_contrib": 80,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k13_0",
+    "risk_tramo_idx": 0.48,
+    "frenadas_emergencia_pct": 9.1,
+    "aceleracion_lateral_g": 0.68,
+    "consumo_kwh_km": 3.17,
+    "cav_readiness_score": 4.2,
+    "vehicles_contrib": 85,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k13_1",
+    "risk_tramo_idx": 0.31,
+    "frenadas_emergencia_pct": 11.2,
+    "aceleracion_lateral_g": 0.5,
+    "consumo_kwh_km": 2.1,
+    "cav_readiness_score": 3.2,
+    "vehicles_contrib": 241,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k13_2",
+    "risk_tramo_idx": 0.22,
+    "frenadas_emergencia_pct": 6.7,
+    "aceleracion_lateral_g": 0.18,
+    "consumo_kwh_km": 2.93,
+    "cav_readiness_score": 6.9,
+    "vehicles_contrib": 182,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k13_3",
+    "risk_tramo_idx": 0.41,
+    "frenadas_emergencia_pct": 7,
+    "aceleracion_lateral_g": 0.29,
+    "consumo_kwh_km": 3.27,
+    "cav_readiness_score": 6.6,
+    "vehicles_contrib": 261,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k13_4",
+    "risk_tramo_idx": 0.93,
+    "frenadas_emergencia_pct": 2,
+    "aceleracion_lateral_g": 0.65,
+    "consumo_kwh_km": 3.61,
+    "cav_readiness_score": 7.9,
+    "vehicles_contrib": 252,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k13_5",
+    "risk_tramo_idx": 0.4,
+    "frenadas_emergencia_pct": 6,
+    "aceleracion_lateral_g": 0.18,
+    "consumo_kwh_km": 1.81,
+    "cav_readiness_score": 9.1,
+    "vehicles_contrib": 166,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k13_6",
+    "risk_tramo_idx": 0.57,
+    "frenadas_emergencia_pct": 7,
+    "aceleracion_lateral_g": 0.78,
+    "consumo_kwh_km": 2.24,
+    "cav_readiness_score": 3.6,
+    "vehicles_contrib": 172,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k13_7",
+    "risk_tramo_idx": 0.72,
+    "frenadas_emergencia_pct": 3.6,
+    "aceleracion_lateral_g": 0.5,
+    "consumo_kwh_km": 1.6,
+    "cav_readiness_score": 8,
+    "vehicles_contrib": 101,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k13_8",
+    "risk_tramo_idx": 0.43,
+    "frenadas_emergencia_pct": 3.9,
+    "aceleracion_lateral_g": 0.49,
+    "consumo_kwh_km": 3.78,
+    "cav_readiness_score": 4.4,
+    "vehicles_contrib": 73,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k13_9",
+    "risk_tramo_idx": 0.96,
+    "frenadas_emergencia_pct": 5.2,
+    "aceleracion_lateral_g": 0.58,
+    "consumo_kwh_km": 3.61,
+    "cav_readiness_score": 8.8,
+    "vehicles_contrib": 164,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k14_0",
+    "risk_tramo_idx": 0.95,
+    "frenadas_emergencia_pct": 1,
+    "aceleracion_lateral_g": 0.76,
+    "consumo_kwh_km": 2.6,
+    "cav_readiness_score": 8.6,
+    "vehicles_contrib": 267,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k14_1",
+    "risk_tramo_idx": 0.34,
+    "frenadas_emergencia_pct": 4.5,
+    "aceleracion_lateral_g": 0.39,
+    "consumo_kwh_km": 3.39,
+    "cav_readiness_score": 6.7,
+    "vehicles_contrib": 277,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k14_2",
+    "risk_tramo_idx": 0.55,
+    "frenadas_emergencia_pct": 3.3,
+    "aceleracion_lateral_g": 0.64,
+    "consumo_kwh_km": 2.55,
+    "cav_readiness_score": 7.9,
+    "vehicles_contrib": 99,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k14_3",
+    "risk_tramo_idx": 0.38,
+    "frenadas_emergencia_pct": 4.6,
+    "aceleracion_lateral_g": 0.56,
+    "consumo_kwh_km": 2.82,
+    "cav_readiness_score": 5.2,
+    "vehicles_contrib": 85,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k14_4",
+    "risk_tramo_idx": 0.36,
+    "frenadas_emergencia_pct": 2.2,
+    "aceleracion_lateral_g": 0.33,
+    "consumo_kwh_km": 1.43,
+    "cav_readiness_score": 6.3,
+    "vehicles_contrib": 111,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k14_5",
+    "risk_tramo_idx": 0.15,
+    "frenadas_emergencia_pct": 11.1,
+    "aceleracion_lateral_g": 0.8,
+    "consumo_kwh_km": 3.16,
+    "cav_readiness_score": 8.6,
+    "vehicles_contrib": 191,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k14_6",
+    "risk_tramo_idx": 0.64,
+    "frenadas_emergencia_pct": 7.7,
+    "aceleracion_lateral_g": 0.73,
+    "consumo_kwh_km": 1.53,
+    "cav_readiness_score": 6.2,
+    "vehicles_contrib": 279,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k14_7",
+    "risk_tramo_idx": 0.55,
+    "frenadas_emergencia_pct": 8.7,
+    "aceleracion_lateral_g": 0.63,
+    "consumo_kwh_km": 3.35,
+    "cav_readiness_score": 5.5,
+    "vehicles_contrib": 204,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k14_8",
+    "risk_tramo_idx": 0.16,
+    "frenadas_emergencia_pct": 10,
+    "aceleracion_lateral_g": 0.77,
+    "consumo_kwh_km": 3.23,
+    "cav_readiness_score": 6.4,
+    "vehicles_contrib": 227,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k14_9",
+    "risk_tramo_idx": 0.36,
+    "frenadas_emergencia_pct": 6.6,
+    "aceleracion_lateral_g": 0.79,
+    "consumo_kwh_km": 3.04,
+    "cav_readiness_score": 8.6,
+    "vehicles_contrib": 59,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k15_0",
+    "risk_tramo_idx": 0.9,
+    "frenadas_emergencia_pct": 1.8,
+    "aceleracion_lateral_g": 0.67,
+    "consumo_kwh_km": 1.29,
+    "cav_readiness_score": 5.3,
+    "vehicles_contrib": 67,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k15_1",
+    "risk_tramo_idx": 0.33,
+    "frenadas_emergencia_pct": 7,
+    "aceleracion_lateral_g": 0.76,
+    "consumo_kwh_km": 1.99,
+    "cav_readiness_score": 4.3,
+    "vehicles_contrib": 193,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k15_2",
+    "risk_tramo_idx": 0.24,
+    "frenadas_emergencia_pct": 7.6,
+    "aceleracion_lateral_g": 0.66,
+    "consumo_kwh_km": 1.88,
+    "cav_readiness_score": 7.9,
+    "vehicles_contrib": 99,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k15_3",
+    "risk_tramo_idx": 0.54,
+    "frenadas_emergencia_pct": 9.4,
+    "aceleracion_lateral_g": 0.64,
+    "consumo_kwh_km": 2.14,
+    "cav_readiness_score": 8.6,
+    "vehicles_contrib": 65,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k15_4",
+    "risk_tramo_idx": 0.97,
+    "frenadas_emergencia_pct": 5.8,
+    "aceleracion_lateral_g": 0.6,
+    "consumo_kwh_km": 1.43,
+    "cav_readiness_score": 3.8,
+    "vehicles_contrib": 103,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k15_5",
+    "risk_tramo_idx": 0.33,
+    "frenadas_emergencia_pct": 2.3,
+    "aceleracion_lateral_g": 0.7,
+    "consumo_kwh_km": 3.64,
+    "cav_readiness_score": 4.7,
+    "vehicles_contrib": 71,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k15_6",
+    "risk_tramo_idx": 0.7,
+    "frenadas_emergencia_pct": 4.1,
+    "aceleracion_lateral_g": 0.24,
+    "consumo_kwh_km": 2.64,
+    "cav_readiness_score": 4.1,
+    "vehicles_contrib": 260,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k15_7",
+    "risk_tramo_idx": 0.77,
+    "frenadas_emergencia_pct": 5,
+    "aceleracion_lateral_g": 0.8,
+    "consumo_kwh_km": 1.99,
+    "cav_readiness_score": 5.4,
+    "vehicles_contrib": 77,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k15_8",
+    "risk_tramo_idx": 0.32,
+    "frenadas_emergencia_pct": 8.3,
+    "aceleracion_lateral_g": 0.79,
+    "consumo_kwh_km": 2.23,
+    "cav_readiness_score": 6.1,
+    "vehicles_contrib": 127,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k15_9",
+    "risk_tramo_idx": 0.75,
+    "frenadas_emergencia_pct": 7.4,
+    "aceleracion_lateral_g": 0.14,
+    "consumo_kwh_km": 2.36,
+    "cav_readiness_score": 8.1,
+    "vehicles_contrib": 229,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k16_0",
+    "risk_tramo_idx": 0.44,
+    "frenadas_emergencia_pct": 4.9,
+    "aceleracion_lateral_g": 0.76,
+    "consumo_kwh_km": 2.76,
+    "cav_readiness_score": 7.5,
+    "vehicles_contrib": 69,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k16_1",
+    "risk_tramo_idx": 0.66,
+    "frenadas_emergencia_pct": 12.2,
+    "aceleracion_lateral_g": 0.22,
+    "consumo_kwh_km": 2.54,
+    "cav_readiness_score": 7.3,
+    "vehicles_contrib": 78,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k16_2",
+    "risk_tramo_idx": 0.66,
+    "frenadas_emergencia_pct": 7.8,
+    "aceleracion_lateral_g": 0.38,
+    "consumo_kwh_km": 3.59,
+    "cav_readiness_score": 5.5,
+    "vehicles_contrib": 236,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k16_3",
+    "risk_tramo_idx": 0.58,
+    "frenadas_emergencia_pct": 3.6,
+    "aceleracion_lateral_g": 0.69,
+    "consumo_kwh_km": 2.49,
+    "cav_readiness_score": 8.7,
+    "vehicles_contrib": 120,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k16_4",
+    "risk_tramo_idx": 0.2,
+    "frenadas_emergencia_pct": 2,
+    "aceleracion_lateral_g": 0.24,
+    "consumo_kwh_km": 3.78,
+    "cav_readiness_score": 6.3,
+    "vehicles_contrib": 56,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k16_5",
+    "risk_tramo_idx": 0.84,
+    "frenadas_emergencia_pct": 2.6,
+    "aceleracion_lateral_g": 0.75,
+    "consumo_kwh_km": 3.41,
+    "cav_readiness_score": 9.7,
+    "vehicles_contrib": 274,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k16_6",
+    "risk_tramo_idx": 0.4,
+    "frenadas_emergencia_pct": 3.7,
+    "aceleracion_lateral_g": 0.76,
+    "consumo_kwh_km": 1.74,
+    "cav_readiness_score": 7.3,
+    "vehicles_contrib": 246,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k16_7",
+    "risk_tramo_idx": 0.28,
+    "frenadas_emergencia_pct": 2.7,
+    "aceleracion_lateral_g": 0.51,
+    "consumo_kwh_km": 3.62,
+    "cav_readiness_score": 3.9,
+    "vehicles_contrib": 100,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k16_8",
+    "risk_tramo_idx": 0.16,
+    "frenadas_emergencia_pct": 3,
+    "aceleracion_lateral_g": 0.12,
+    "consumo_kwh_km": 1.5,
+    "cav_readiness_score": 7.6,
+    "vehicles_contrib": 98,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k16_9",
+    "risk_tramo_idx": 0.63,
+    "frenadas_emergencia_pct": 4.1,
+    "aceleracion_lateral_g": 0.34,
+    "consumo_kwh_km": 3.33,
+    "cav_readiness_score": 5.3,
+    "vehicles_contrib": 194,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k17_0",
+    "risk_tramo_idx": 0.7,
+    "frenadas_emergencia_pct": 2.8,
+    "aceleracion_lateral_g": 0.6,
+    "consumo_kwh_km": 2.19,
+    "cav_readiness_score": 7.7,
+    "vehicles_contrib": 206,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k17_1",
+    "risk_tramo_idx": 0.13,
+    "frenadas_emergencia_pct": 11.2,
+    "aceleracion_lateral_g": 0.88,
+    "consumo_kwh_km": 3.48,
+    "cav_readiness_score": 3.6,
+    "vehicles_contrib": 160,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k17_2",
+    "risk_tramo_idx": 0.56,
+    "frenadas_emergencia_pct": 1.7,
+    "aceleracion_lateral_g": 0.61,
+    "consumo_kwh_km": 3.46,
+    "cav_readiness_score": 4.3,
+    "vehicles_contrib": 60,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k17_3",
+    "risk_tramo_idx": 0.31,
+    "frenadas_emergencia_pct": 6.9,
+    "aceleracion_lateral_g": 0.32,
+    "consumo_kwh_km": 3.3,
+    "cav_readiness_score": 8.8,
+    "vehicles_contrib": 224,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k17_4",
+    "risk_tramo_idx": 0.67,
+    "frenadas_emergencia_pct": 5.6,
+    "aceleracion_lateral_g": 0.61,
+    "consumo_kwh_km": 3.25,
+    "cav_readiness_score": 4.6,
+    "vehicles_contrib": 202,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k17_5",
+    "risk_tramo_idx": 0.27,
+    "frenadas_emergencia_pct": 12.2,
+    "aceleracion_lateral_g": 0.54,
+    "consumo_kwh_km": 1.99,
+    "cav_readiness_score": 8.7,
+    "vehicles_contrib": 156,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k17_6",
+    "risk_tramo_idx": 0.71,
+    "frenadas_emergencia_pct": 2.1,
+    "aceleracion_lateral_g": 0.72,
+    "consumo_kwh_km": 1.41,
+    "cav_readiness_score": 5,
+    "vehicles_contrib": 99,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k17_7",
+    "risk_tramo_idx": 0.45,
+    "frenadas_emergencia_pct": 5.4,
+    "aceleracion_lateral_g": 0.2,
+    "consumo_kwh_km": 2.25,
+    "cav_readiness_score": 7.4,
+    "vehicles_contrib": 198,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k17_8",
+    "risk_tramo_idx": 0.93,
+    "frenadas_emergencia_pct": 12,
+    "aceleracion_lateral_g": 0.71,
+    "consumo_kwh_km": 1.65,
+    "cav_readiness_score": 7.8,
+    "vehicles_contrib": 125,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k17_9",
+    "risk_tramo_idx": 0.24,
+    "frenadas_emergencia_pct": 10.8,
+    "aceleracion_lateral_g": 0.54,
+    "consumo_kwh_km": 3.01,
+    "cav_readiness_score": 6.5,
+    "vehicles_contrib": 68,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k18_0",
+    "risk_tramo_idx": 0.41,
+    "frenadas_emergencia_pct": 10.3,
+    "aceleracion_lateral_g": 0.86,
+    "consumo_kwh_km": 2.1,
+    "cav_readiness_score": 5.1,
+    "vehicles_contrib": 76,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k18_1",
+    "risk_tramo_idx": 0.22,
+    "frenadas_emergencia_pct": 3.8,
+    "aceleracion_lateral_g": 0.38,
+    "consumo_kwh_km": 3.74,
+    "cav_readiness_score": 4.5,
+    "vehicles_contrib": 237,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k18_2",
+    "risk_tramo_idx": 0.92,
+    "frenadas_emergencia_pct": 2.8,
+    "aceleracion_lateral_g": 0.61,
+    "consumo_kwh_km": 2.87,
+    "cav_readiness_score": 3.3,
+    "vehicles_contrib": 50,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k18_3",
+    "risk_tramo_idx": 0.87,
+    "frenadas_emergencia_pct": 8.6,
+    "aceleracion_lateral_g": 0.84,
+    "consumo_kwh_km": 3.34,
+    "cav_readiness_score": 5.1,
+    "vehicles_contrib": 251,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k18_4",
+    "risk_tramo_idx": 0.34,
+    "frenadas_emergencia_pct": 11.6,
+    "aceleracion_lateral_g": 0.2,
+    "consumo_kwh_km": 1.54,
+    "cav_readiness_score": 7.5,
+    "vehicles_contrib": 105,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k18_5",
+    "risk_tramo_idx": 0.69,
+    "frenadas_emergencia_pct": 7.3,
+    "aceleracion_lateral_g": 0.84,
+    "consumo_kwh_km": 3.44,
+    "cav_readiness_score": 9.4,
+    "vehicles_contrib": 261,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k18_6",
+    "risk_tramo_idx": 0.82,
+    "frenadas_emergencia_pct": 7.4,
+    "aceleracion_lateral_g": 0.65,
+    "consumo_kwh_km": 3.6,
+    "cav_readiness_score": 8.9,
+    "vehicles_contrib": 54,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k18_7",
+    "risk_tramo_idx": 0.6,
+    "frenadas_emergencia_pct": 4,
+    "aceleracion_lateral_g": 0.17,
+    "consumo_kwh_km": 2.47,
+    "cav_readiness_score": 8.2,
+    "vehicles_contrib": 256,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k18_8",
+    "risk_tramo_idx": 0.58,
+    "frenadas_emergencia_pct": 9.7,
+    "aceleracion_lateral_g": 0.35,
+    "consumo_kwh_km": 2.78,
+    "cav_readiness_score": 8.4,
+    "vehicles_contrib": 58,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k18_9",
+    "risk_tramo_idx": 0.33,
+    "frenadas_emergencia_pct": 3,
+    "aceleracion_lateral_g": 0.67,
+    "consumo_kwh_km": 3.19,
+    "cav_readiness_score": 7.6,
+    "vehicles_contrib": 165,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k19_0",
+    "risk_tramo_idx": 0.2,
+    "frenadas_emergencia_pct": 4.6,
+    "aceleracion_lateral_g": 0.17,
+    "consumo_kwh_km": 1.65,
+    "cav_readiness_score": 4.8,
+    "vehicles_contrib": 205,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k19_1",
+    "risk_tramo_idx": 0.89,
+    "frenadas_emergencia_pct": 5.7,
+    "aceleracion_lateral_g": 0.57,
+    "consumo_kwh_km": 2.51,
+    "cav_readiness_score": 9.2,
+    "vehicles_contrib": 252,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k19_2",
+    "risk_tramo_idx": 0.89,
+    "frenadas_emergencia_pct": 6.7,
+    "aceleracion_lateral_g": 0.39,
+    "consumo_kwh_km": 2.24,
+    "cav_readiness_score": 7.6,
+    "vehicles_contrib": 80,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k19_3",
+    "risk_tramo_idx": 0.66,
+    "frenadas_emergencia_pct": 3.6,
+    "aceleracion_lateral_g": 0.6,
+    "consumo_kwh_km": 1.58,
+    "cav_readiness_score": 6.9,
+    "vehicles_contrib": 128,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k19_4",
+    "risk_tramo_idx": 0.41,
+    "frenadas_emergencia_pct": 2.1,
+    "aceleracion_lateral_g": 0.16,
+    "consumo_kwh_km": 2.16,
+    "cav_readiness_score": 3.8,
+    "vehicles_contrib": 144,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k19_5",
+    "risk_tramo_idx": 0.42,
+    "frenadas_emergencia_pct": 7.9,
+    "aceleracion_lateral_g": 0.79,
+    "consumo_kwh_km": 1.38,
+    "cav_readiness_score": 6.1,
+    "vehicles_contrib": 173,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k19_6",
+    "risk_tramo_idx": 0.74,
+    "frenadas_emergencia_pct": 4.1,
+    "aceleracion_lateral_g": 0.87,
+    "consumo_kwh_km": 1.27,
+    "cav_readiness_score": 6.2,
+    "vehicles_contrib": 121,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k19_7",
+    "risk_tramo_idx": 0.89,
+    "frenadas_emergencia_pct": 7.5,
+    "aceleracion_lateral_g": 0.87,
+    "consumo_kwh_km": 1.55,
+    "cav_readiness_score": 8.9,
+    "vehicles_contrib": 151,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k19_8",
+    "risk_tramo_idx": 0.88,
+    "frenadas_emergencia_pct": 2.6,
+    "aceleracion_lateral_g": 0.7,
+    "consumo_kwh_km": 3.7,
+    "cav_readiness_score": 6.8,
+    "vehicles_contrib": 250,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k19_9",
+    "risk_tramo_idx": 0.79,
+    "frenadas_emergencia_pct": 6.4,
+    "aceleracion_lateral_g": 0.22,
+    "consumo_kwh_km": 2.63,
+    "cav_readiness_score": 5.6,
+    "vehicles_contrib": 95,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k20_0",
+    "risk_tramo_idx": 0.67,
+    "frenadas_emergencia_pct": 7,
+    "aceleracion_lateral_g": 0.7,
+    "consumo_kwh_km": 3.71,
+    "cav_readiness_score": 9.6,
+    "vehicles_contrib": 125,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k20_1",
+    "risk_tramo_idx": 0.19,
+    "frenadas_emergencia_pct": 1.4,
+    "aceleracion_lateral_g": 0.14,
+    "consumo_kwh_km": 2.32,
+    "cav_readiness_score": 3.8,
+    "vehicles_contrib": 231,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k20_2",
+    "risk_tramo_idx": 0.26,
+    "frenadas_emergencia_pct": 4.7,
+    "aceleracion_lateral_g": 0.14,
+    "consumo_kwh_km": 2.01,
+    "cav_readiness_score": 5.9,
+    "vehicles_contrib": 269,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k20_3",
+    "risk_tramo_idx": 0.89,
+    "frenadas_emergencia_pct": 2.4,
+    "aceleracion_lateral_g": 0.37,
+    "consumo_kwh_km": 2.52,
+    "cav_readiness_score": 3.4,
+    "vehicles_contrib": 287,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k20_4",
+    "risk_tramo_idx": 0.64,
+    "frenadas_emergencia_pct": 1.5,
+    "aceleracion_lateral_g": 0.5,
+    "consumo_kwh_km": 2.34,
+    "cav_readiness_score": 8.1,
+    "vehicles_contrib": 139,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k20_5",
+    "risk_tramo_idx": 0.13,
+    "frenadas_emergencia_pct": 12.3,
+    "aceleracion_lateral_g": 0.71,
+    "consumo_kwh_km": 1.47,
+    "cav_readiness_score": 9.3,
+    "vehicles_contrib": 200,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k20_6",
+    "risk_tramo_idx": 0.21,
+    "frenadas_emergencia_pct": 4.5,
+    "aceleracion_lateral_g": 0.65,
+    "consumo_kwh_km": 2.87,
+    "cav_readiness_score": 5,
+    "vehicles_contrib": 64,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k20_7",
+    "risk_tramo_idx": 0.69,
+    "frenadas_emergencia_pct": 10.2,
+    "aceleracion_lateral_g": 0.46,
+    "consumo_kwh_km": 1.76,
+    "cav_readiness_score": 8.9,
+    "vehicles_contrib": 142,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k20_8",
+    "risk_tramo_idx": 0.12,
+    "frenadas_emergencia_pct": 3.8,
+    "aceleracion_lateral_g": 0.33,
+    "consumo_kwh_km": 2.81,
+    "cav_readiness_score": 5.1,
+    "vehicles_contrib": 260,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k20_9",
+    "risk_tramo_idx": 0.26,
+    "frenadas_emergencia_pct": 8.7,
+    "aceleracion_lateral_g": 0.89,
+    "consumo_kwh_km": 2.89,
+    "cav_readiness_score": 9.2,
+    "vehicles_contrib": 84,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k21_0",
+    "risk_tramo_idx": 0.59,
+    "frenadas_emergencia_pct": 9.6,
+    "aceleracion_lateral_g": 0.45,
+    "consumo_kwh_km": 1.6,
+    "cav_readiness_score": 8.2,
+    "vehicles_contrib": 255,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k21_1",
+    "risk_tramo_idx": 0.72,
+    "frenadas_emergencia_pct": 7.7,
+    "aceleracion_lateral_g": 0.47,
+    "consumo_kwh_km": 1.36,
+    "cav_readiness_score": 8.5,
+    "vehicles_contrib": 133,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k21_2",
+    "risk_tramo_idx": 0.68,
+    "frenadas_emergencia_pct": 6.3,
+    "aceleracion_lateral_g": 0.25,
+    "consumo_kwh_km": 3.23,
+    "cav_readiness_score": 3.2,
+    "vehicles_contrib": 134,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k21_3",
+    "risk_tramo_idx": 0.31,
+    "frenadas_emergencia_pct": 5.6,
+    "aceleracion_lateral_g": 0.73,
+    "consumo_kwh_km": 2.4,
+    "cav_readiness_score": 9.6,
+    "vehicles_contrib": 96,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k21_4",
+    "risk_tramo_idx": 0.73,
+    "frenadas_emergencia_pct": 4.8,
+    "aceleracion_lateral_g": 0.65,
+    "consumo_kwh_km": 1.35,
+    "cav_readiness_score": 8,
+    "vehicles_contrib": 54,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k21_5",
+    "risk_tramo_idx": 0.32,
+    "frenadas_emergencia_pct": 11.6,
+    "aceleracion_lateral_g": 0.29,
+    "consumo_kwh_km": 3.79,
+    "cav_readiness_score": 5.1,
+    "vehicles_contrib": 215,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k21_6",
+    "risk_tramo_idx": 0.4,
+    "frenadas_emergencia_pct": 10.4,
+    "aceleracion_lateral_g": 0.18,
+    "consumo_kwh_km": 1.35,
+    "cav_readiness_score": 8.7,
+    "vehicles_contrib": 180,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k21_7",
+    "risk_tramo_idx": 0.76,
+    "frenadas_emergencia_pct": 12,
+    "aceleracion_lateral_g": 0.64,
+    "consumo_kwh_km": 3.01,
+    "cav_readiness_score": 5,
+    "vehicles_contrib": 115,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k21_8",
+    "risk_tramo_idx": 0.68,
+    "frenadas_emergencia_pct": 2.2,
+    "aceleracion_lateral_g": 0.62,
+    "consumo_kwh_km": 3.76,
+    "cav_readiness_score": 8.9,
+    "vehicles_contrib": 218,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k21_9",
+    "risk_tramo_idx": 0.85,
+    "frenadas_emergencia_pct": 9.3,
+    "aceleracion_lateral_g": 0.33,
+    "consumo_kwh_km": 1.82,
+    "cav_readiness_score": 3.9,
+    "vehicles_contrib": 167,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k22_0",
+    "risk_tramo_idx": 0.69,
+    "frenadas_emergencia_pct": 11.7,
+    "aceleracion_lateral_g": 0.85,
+    "consumo_kwh_km": 1.57,
+    "cav_readiness_score": 7.8,
+    "vehicles_contrib": 110,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k22_1",
+    "risk_tramo_idx": 0.61,
+    "frenadas_emergencia_pct": 2.9,
+    "aceleracion_lateral_g": 0.24,
+    "consumo_kwh_km": 1.52,
+    "cav_readiness_score": 6.7,
+    "vehicles_contrib": 203,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k22_2",
+    "risk_tramo_idx": 0.2,
+    "frenadas_emergencia_pct": 1.6,
+    "aceleracion_lateral_g": 0.45,
+    "consumo_kwh_km": 1.99,
+    "cav_readiness_score": 3.7,
+    "vehicles_contrib": 202,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k22_3",
+    "risk_tramo_idx": 0.44,
+    "frenadas_emergencia_pct": 9.4,
+    "aceleracion_lateral_g": 0.85,
+    "consumo_kwh_km": 1.46,
+    "cav_readiness_score": 4.7,
+    "vehicles_contrib": 185,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k22_4",
+    "risk_tramo_idx": 0.35,
+    "frenadas_emergencia_pct": 7.5,
+    "aceleracion_lateral_g": 0.44,
+    "consumo_kwh_km": 3,
+    "cav_readiness_score": 3.2,
+    "vehicles_contrib": 167,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k22_5",
+    "risk_tramo_idx": 0.33,
+    "frenadas_emergencia_pct": 10.6,
+    "aceleracion_lateral_g": 0.61,
+    "consumo_kwh_km": 1.36,
+    "cav_readiness_score": 6.2,
+    "vehicles_contrib": 111,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k22_6",
+    "risk_tramo_idx": 0.96,
+    "frenadas_emergencia_pct": 2.4,
+    "aceleracion_lateral_g": 0.43,
+    "consumo_kwh_km": 2.52,
+    "cav_readiness_score": 5.1,
+    "vehicles_contrib": 153,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k22_7",
+    "risk_tramo_idx": 0.46,
+    "frenadas_emergencia_pct": 10,
+    "aceleracion_lateral_g": 0.33,
+    "consumo_kwh_km": 3.79,
+    "cav_readiness_score": 7.1,
+    "vehicles_contrib": 193,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k22_8",
+    "risk_tramo_idx": 0.89,
+    "frenadas_emergencia_pct": 3.1,
+    "aceleracion_lateral_g": 0.88,
+    "consumo_kwh_km": 3.32,
+    "cav_readiness_score": 5.1,
+    "vehicles_contrib": 183,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k22_9",
+    "risk_tramo_idx": 0.66,
+    "frenadas_emergencia_pct": 2.7,
+    "aceleracion_lateral_g": 0.44,
+    "consumo_kwh_km": 2.8,
+    "cav_readiness_score": 5.1,
+    "vehicles_contrib": 201,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k23_0",
+    "risk_tramo_idx": 0.8,
+    "frenadas_emergencia_pct": 2.7,
+    "aceleracion_lateral_g": 0.81,
+    "consumo_kwh_km": 2,
+    "cav_readiness_score": 8.1,
+    "vehicles_contrib": 208,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k23_1",
+    "risk_tramo_idx": 0.55,
+    "frenadas_emergencia_pct": 10.2,
+    "aceleracion_lateral_g": 0.3,
+    "consumo_kwh_km": 2.82,
+    "cav_readiness_score": 3.4,
+    "vehicles_contrib": 218,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k23_2",
+    "risk_tramo_idx": 0.62,
+    "frenadas_emergencia_pct": 8.5,
+    "aceleracion_lateral_g": 0.28,
+    "consumo_kwh_km": 2.57,
+    "cav_readiness_score": 9.1,
+    "vehicles_contrib": 242,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k23_3",
+    "risk_tramo_idx": 0.54,
+    "frenadas_emergencia_pct": 6.9,
+    "aceleracion_lateral_g": 0.14,
+    "consumo_kwh_km": 2.31,
+    "cav_readiness_score": 8.8,
+    "vehicles_contrib": 146,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k23_4",
+    "risk_tramo_idx": 0.29,
+    "frenadas_emergencia_pct": 5,
+    "aceleracion_lateral_g": 0.62,
+    "consumo_kwh_km": 1.54,
+    "cav_readiness_score": 7.6,
+    "vehicles_contrib": 128,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k23_5",
+    "risk_tramo_idx": 0.74,
+    "frenadas_emergencia_pct": 11,
+    "aceleracion_lateral_g": 0.4,
+    "consumo_kwh_km": 3.51,
+    "cav_readiness_score": 7.1,
+    "vehicles_contrib": 189,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k23_6",
+    "risk_tramo_idx": 0.36,
+    "frenadas_emergencia_pct": 5.4,
+    "aceleracion_lateral_g": 0.79,
+    "consumo_kwh_km": 2.37,
+    "cav_readiness_score": 9.1,
+    "vehicles_contrib": 97,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k23_7",
+    "risk_tramo_idx": 0.14,
+    "frenadas_emergencia_pct": 10.3,
+    "aceleracion_lateral_g": 0.48,
+    "consumo_kwh_km": 1.71,
+    "cav_readiness_score": 4.3,
+    "vehicles_contrib": 187,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k23_8",
+    "risk_tramo_idx": 0.68,
+    "frenadas_emergencia_pct": 5.9,
+    "aceleracion_lateral_g": 0.87,
+    "consumo_kwh_km": 2.16,
+    "cav_readiness_score": 3.6,
+    "vehicles_contrib": 129,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k23_9",
+    "risk_tramo_idx": 0.27,
+    "frenadas_emergencia_pct": 5.2,
+    "aceleracion_lateral_g": 0.26,
+    "consumo_kwh_km": 2.28,
+    "cav_readiness_score": 4.7,
+    "vehicles_contrib": 223,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k24_0",
+    "risk_tramo_idx": 0.93,
+    "frenadas_emergencia_pct": 6.2,
+    "aceleracion_lateral_g": 0.79,
+    "consumo_kwh_km": 3.35,
+    "cav_readiness_score": 8.4,
+    "vehicles_contrib": 244,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k24_1",
+    "risk_tramo_idx": 0.94,
+    "frenadas_emergencia_pct": 4.3,
+    "aceleracion_lateral_g": 0.72,
+    "consumo_kwh_km": 3.11,
+    "cav_readiness_score": 3.3,
+    "vehicles_contrib": 158,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k24_2",
+    "risk_tramo_idx": 0.91,
+    "frenadas_emergencia_pct": 9.5,
+    "aceleracion_lateral_g": 0.71,
+    "consumo_kwh_km": 3.2,
+    "cav_readiness_score": 7,
+    "vehicles_contrib": 102,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k24_3",
+    "risk_tramo_idx": 0.44,
+    "frenadas_emergencia_pct": 6.6,
+    "aceleracion_lateral_g": 0.77,
+    "consumo_kwh_km": 1.23,
+    "cav_readiness_score": 9.8,
+    "vehicles_contrib": 250,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k24_4",
+    "risk_tramo_idx": 0.13,
+    "frenadas_emergencia_pct": 3.5,
+    "aceleracion_lateral_g": 0.71,
+    "consumo_kwh_km": 2.28,
+    "cav_readiness_score": 8.8,
+    "vehicles_contrib": 225,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k24_5",
+    "risk_tramo_idx": 0.92,
+    "frenadas_emergencia_pct": 11.2,
+    "aceleracion_lateral_g": 0.6,
+    "consumo_kwh_km": 2.45,
+    "cav_readiness_score": 6.6,
+    "vehicles_contrib": 211,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k24_6",
+    "risk_tramo_idx": 0.49,
+    "frenadas_emergencia_pct": 5.3,
+    "aceleracion_lateral_g": 0.22,
+    "consumo_kwh_km": 1.25,
+    "cav_readiness_score": 3.5,
+    "vehicles_contrib": 191,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k24_7",
+    "risk_tramo_idx": 0.95,
+    "frenadas_emergencia_pct": 7.1,
+    "aceleracion_lateral_g": 0.15,
+    "consumo_kwh_km": 1.88,
+    "cav_readiness_score": 8.7,
+    "vehicles_contrib": 232,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k24_8",
+    "risk_tramo_idx": 0.95,
+    "frenadas_emergencia_pct": 11.3,
+    "aceleracion_lateral_g": 0.83,
+    "consumo_kwh_km": 3.18,
+    "cav_readiness_score": 7.1,
+    "vehicles_contrib": 261,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k24_9",
+    "risk_tramo_idx": 0.85,
+    "frenadas_emergencia_pct": 8,
+    "aceleracion_lateral_g": 0.59,
+    "consumo_kwh_km": 1.56,
+    "cav_readiness_score": 3.9,
+    "vehicles_contrib": 264,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k25_0",
+    "risk_tramo_idx": 0.37,
+    "frenadas_emergencia_pct": 2.2,
+    "aceleracion_lateral_g": 0.73,
+    "consumo_kwh_km": 2.59,
+    "cav_readiness_score": 3.7,
+    "vehicles_contrib": 203,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k25_1",
+    "risk_tramo_idx": 0.45,
+    "frenadas_emergencia_pct": 11.7,
+    "aceleracion_lateral_g": 0.49,
+    "consumo_kwh_km": 1.76,
+    "cav_readiness_score": 9.2,
+    "vehicles_contrib": 207,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k25_2",
+    "risk_tramo_idx": 0.85,
+    "frenadas_emergencia_pct": 8.1,
+    "aceleracion_lateral_g": 0.21,
+    "consumo_kwh_km": 1.23,
+    "cav_readiness_score": 7.6,
+    "vehicles_contrib": 106,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k25_3",
+    "risk_tramo_idx": 0.39,
+    "frenadas_emergencia_pct": 4.7,
+    "aceleracion_lateral_g": 0.22,
+    "consumo_kwh_km": 1.83,
+    "cav_readiness_score": 8.7,
+    "vehicles_contrib": 265,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k25_4",
+    "risk_tramo_idx": 0.27,
+    "frenadas_emergencia_pct": 2.4,
+    "aceleracion_lateral_g": 0.65,
+    "consumo_kwh_km": 3.74,
+    "cav_readiness_score": 9,
+    "vehicles_contrib": 263,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k25_5",
+    "risk_tramo_idx": 0.6,
+    "frenadas_emergencia_pct": 10,
+    "aceleracion_lateral_g": 0.45,
+    "consumo_kwh_km": 3.28,
+    "cav_readiness_score": 6.9,
+    "vehicles_contrib": 166,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k25_6",
+    "risk_tramo_idx": 0.93,
+    "frenadas_emergencia_pct": 8,
+    "aceleracion_lateral_g": 0.27,
+    "consumo_kwh_km": 3.69,
+    "cav_readiness_score": 6.6,
+    "vehicles_contrib": 229,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k25_7",
+    "risk_tramo_idx": 0.72,
+    "frenadas_emergencia_pct": 7,
+    "aceleracion_lateral_g": 0.5,
+    "consumo_kwh_km": 2.47,
+    "cav_readiness_score": 6,
+    "vehicles_contrib": 184,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k25_8",
+    "risk_tramo_idx": 0.61,
+    "frenadas_emergencia_pct": 11.2,
+    "aceleracion_lateral_g": 0.17,
+    "consumo_kwh_km": 1.49,
+    "cav_readiness_score": 5.2,
+    "vehicles_contrib": 221,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k25_9",
+    "risk_tramo_idx": 0.2,
+    "frenadas_emergencia_pct": 9.9,
+    "aceleracion_lateral_g": 0.57,
+    "consumo_kwh_km": 2.62,
+    "cav_readiness_score": 6,
+    "vehicles_contrib": 69,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k26_0",
+    "risk_tramo_idx": 0.65,
+    "frenadas_emergencia_pct": 2.6,
+    "aceleracion_lateral_g": 0.33,
+    "consumo_kwh_km": 2.38,
+    "cav_readiness_score": 8.3,
+    "vehicles_contrib": 259,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k26_1",
+    "risk_tramo_idx": 0.97,
+    "frenadas_emergencia_pct": 4.4,
+    "aceleracion_lateral_g": 0.73,
+    "consumo_kwh_km": 3.4,
+    "cav_readiness_score": 7.1,
+    "vehicles_contrib": 195,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k26_2",
+    "risk_tramo_idx": 0.24,
+    "frenadas_emergencia_pct": 3.7,
+    "aceleracion_lateral_g": 0.36,
+    "consumo_kwh_km": 1.46,
+    "cav_readiness_score": 9.1,
+    "vehicles_contrib": 281,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k26_3",
+    "risk_tramo_idx": 0.57,
+    "frenadas_emergencia_pct": 9.4,
+    "aceleracion_lateral_g": 0.47,
+    "consumo_kwh_km": 2.47,
+    "cav_readiness_score": 6.1,
+    "vehicles_contrib": 59,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k26_4",
+    "risk_tramo_idx": 0.87,
+    "frenadas_emergencia_pct": 1.2,
+    "aceleracion_lateral_g": 0.13,
+    "consumo_kwh_km": 1.59,
+    "cav_readiness_score": 7.2,
+    "vehicles_contrib": 147,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k26_5",
+    "risk_tramo_idx": 0.76,
+    "frenadas_emergencia_pct": 7.4,
+    "aceleracion_lateral_g": 0.18,
+    "consumo_kwh_km": 2.04,
+    "cav_readiness_score": 7.3,
+    "vehicles_contrib": 207,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k26_6",
+    "risk_tramo_idx": 0.72,
+    "frenadas_emergencia_pct": 9.6,
+    "aceleracion_lateral_g": 0.42,
+    "consumo_kwh_km": 3.12,
+    "cav_readiness_score": 7.1,
+    "vehicles_contrib": 70,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k26_7",
+    "risk_tramo_idx": 0.72,
+    "frenadas_emergencia_pct": 11,
+    "aceleracion_lateral_g": 0.49,
+    "consumo_kwh_km": 2.44,
+    "cav_readiness_score": 7.8,
+    "vehicles_contrib": 154,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k26_8",
+    "risk_tramo_idx": 0.43,
+    "frenadas_emergencia_pct": 4.8,
+    "aceleracion_lateral_g": 0.58,
+    "consumo_kwh_km": 2.18,
+    "cav_readiness_score": 4.7,
+    "vehicles_contrib": 57,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k26_9",
+    "risk_tramo_idx": 0.37,
+    "frenadas_emergencia_pct": 10.3,
+    "aceleracion_lateral_g": 0.34,
+    "consumo_kwh_km": 2.23,
+    "cav_readiness_score": 6.5,
+    "vehicles_contrib": 63,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k27_0",
+    "risk_tramo_idx": 0.82,
+    "frenadas_emergencia_pct": 2.1,
+    "aceleracion_lateral_g": 0.66,
+    "consumo_kwh_km": 2.39,
+    "cav_readiness_score": 3.8,
+    "vehicles_contrib": 242,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k27_1",
+    "risk_tramo_idx": 0.82,
+    "frenadas_emergencia_pct": 10.6,
+    "aceleracion_lateral_g": 0.78,
+    "consumo_kwh_km": 3.24,
+    "cav_readiness_score": 5.7,
+    "vehicles_contrib": 221,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k27_2",
+    "risk_tramo_idx": 0.87,
+    "frenadas_emergencia_pct": 2.3,
+    "aceleracion_lateral_g": 0.72,
+    "consumo_kwh_km": 3.52,
+    "cav_readiness_score": 6.4,
+    "vehicles_contrib": 71,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k27_3",
+    "risk_tramo_idx": 0.91,
+    "frenadas_emergencia_pct": 5.4,
+    "aceleracion_lateral_g": 0.15,
+    "consumo_kwh_km": 3.68,
+    "cav_readiness_score": 7.5,
+    "vehicles_contrib": 140,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k27_4",
+    "risk_tramo_idx": 0.56,
+    "frenadas_emergencia_pct": 10,
+    "aceleracion_lateral_g": 0.49,
+    "consumo_kwh_km": 3.25,
+    "cav_readiness_score": 9.5,
+    "vehicles_contrib": 247,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k27_5",
+    "risk_tramo_idx": 0.55,
+    "frenadas_emergencia_pct": 2.5,
+    "aceleracion_lateral_g": 0.2,
+    "consumo_kwh_km": 2.02,
+    "cav_readiness_score": 7.1,
+    "vehicles_contrib": 67,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k27_6",
+    "risk_tramo_idx": 0.81,
+    "frenadas_emergencia_pct": 3.5,
+    "aceleracion_lateral_g": 0.31,
+    "consumo_kwh_km": 2.99,
+    "cav_readiness_score": 8.1,
+    "vehicles_contrib": 130,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k27_7",
+    "risk_tramo_idx": 0.68,
+    "frenadas_emergencia_pct": 9.2,
+    "aceleracion_lateral_g": 0.88,
+    "consumo_kwh_km": 2.34,
+    "cav_readiness_score": 6.5,
+    "vehicles_contrib": 257,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k27_8",
+    "risk_tramo_idx": 0.72,
+    "frenadas_emergencia_pct": 9.2,
+    "aceleracion_lateral_g": 0.23,
+    "consumo_kwh_km": 1.86,
+    "cav_readiness_score": 7.3,
+    "vehicles_contrib": 257,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k27_9",
+    "risk_tramo_idx": 0.8,
+    "frenadas_emergencia_pct": 8.2,
+    "aceleracion_lateral_g": 0.5,
+    "consumo_kwh_km": 3.39,
+    "cav_readiness_score": 3.6,
+    "vehicles_contrib": 186,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k28_0",
+    "risk_tramo_idx": 0.89,
+    "frenadas_emergencia_pct": 8.8,
+    "aceleracion_lateral_g": 0.6,
+    "consumo_kwh_km": 1.3,
+    "cav_readiness_score": 4.8,
+    "vehicles_contrib": 83,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k28_1",
+    "risk_tramo_idx": 0.41,
+    "frenadas_emergencia_pct": 7.1,
+    "aceleracion_lateral_g": 0.66,
+    "consumo_kwh_km": 3.54,
+    "cav_readiness_score": 5.5,
+    "vehicles_contrib": 88,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k28_2",
+    "risk_tramo_idx": 0.44,
+    "frenadas_emergencia_pct": 3.7,
+    "aceleracion_lateral_g": 0.55,
+    "consumo_kwh_km": 2.4,
+    "cav_readiness_score": 6.3,
+    "vehicles_contrib": 191,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k28_3",
+    "risk_tramo_idx": 0.2,
+    "frenadas_emergencia_pct": 4.8,
+    "aceleracion_lateral_g": 0.13,
+    "consumo_kwh_km": 2.86,
+    "cav_readiness_score": 3.4,
+    "vehicles_contrib": 147,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k28_4",
+    "risk_tramo_idx": 0.62,
+    "frenadas_emergencia_pct": 2.9,
+    "aceleracion_lateral_g": 0.37,
+    "consumo_kwh_km": 2.91,
+    "cav_readiness_score": 4,
+    "vehicles_contrib": 94,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k28_5",
+    "risk_tramo_idx": 0.15,
+    "frenadas_emergencia_pct": 11.3,
+    "aceleracion_lateral_g": 0.52,
+    "consumo_kwh_km": 3.53,
+    "cav_readiness_score": 5,
+    "vehicles_contrib": 149,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k28_6",
+    "risk_tramo_idx": 0.52,
+    "frenadas_emergencia_pct": 7.6,
+    "aceleracion_lateral_g": 0.19,
+    "consumo_kwh_km": 2.86,
+    "cav_readiness_score": 9.6,
+    "vehicles_contrib": 74,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k28_7",
+    "risk_tramo_idx": 0.59,
+    "frenadas_emergencia_pct": 5.4,
+    "aceleracion_lateral_g": 0.39,
+    "consumo_kwh_km": 2.8,
+    "cav_readiness_score": 5.3,
+    "vehicles_contrib": 87,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k28_8",
+    "risk_tramo_idx": 0.37,
+    "frenadas_emergencia_pct": 6.2,
+    "aceleracion_lateral_g": 0.15,
+    "consumo_kwh_km": 1.37,
+    "cav_readiness_score": 6.3,
+    "vehicles_contrib": 145,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k28_9",
+    "risk_tramo_idx": 0.63,
+    "frenadas_emergencia_pct": 11.8,
+    "aceleracion_lateral_g": 0.18,
+    "consumo_kwh_km": 2.55,
+    "cav_readiness_score": 4.4,
+    "vehicles_contrib": 93,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k29_0",
+    "risk_tramo_idx": 0.15,
+    "frenadas_emergencia_pct": 2.6,
+    "aceleracion_lateral_g": 0.43,
+    "consumo_kwh_km": 1.59,
+    "cav_readiness_score": 7.2,
+    "vehicles_contrib": 286,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k29_1",
+    "risk_tramo_idx": 0.15,
+    "frenadas_emergencia_pct": 7.6,
+    "aceleracion_lateral_g": 0.22,
+    "consumo_kwh_km": 3.12,
+    "cav_readiness_score": 5,
+    "vehicles_contrib": 192,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k29_2",
+    "risk_tramo_idx": 0.83,
+    "frenadas_emergencia_pct": 6.7,
+    "aceleracion_lateral_g": 0.56,
+    "consumo_kwh_km": 2.53,
+    "cav_readiness_score": 4.5,
+    "vehicles_contrib": 252,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k29_3",
+    "risk_tramo_idx": 0.43,
+    "frenadas_emergencia_pct": 7.9,
+    "aceleracion_lateral_g": 0.65,
+    "consumo_kwh_km": 2.97,
+    "cav_readiness_score": 6.6,
+    "vehicles_contrib": 273,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k29_4",
+    "risk_tramo_idx": 0.23,
+    "frenadas_emergencia_pct": 1,
+    "aceleracion_lateral_g": 0.74,
+    "consumo_kwh_km": 1.31,
+    "cav_readiness_score": 3.1,
+    "vehicles_contrib": 282,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k29_5",
+    "risk_tramo_idx": 0.57,
+    "frenadas_emergencia_pct": 10.9,
+    "aceleracion_lateral_g": 0.27,
+    "consumo_kwh_km": 1.42,
+    "cav_readiness_score": 3.2,
+    "vehicles_contrib": 151,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k29_6",
+    "risk_tramo_idx": 0.78,
+    "frenadas_emergencia_pct": 11.6,
+    "aceleracion_lateral_g": 0.25,
+    "consumo_kwh_km": 3.06,
+    "cav_readiness_score": 4.6,
+    "vehicles_contrib": 170,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k29_7",
+    "risk_tramo_idx": 0.31,
+    "frenadas_emergencia_pct": 7.4,
+    "aceleracion_lateral_g": 0.2,
+    "consumo_kwh_km": 1.39,
+    "cav_readiness_score": 3.3,
+    "vehicles_contrib": 245,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k29_8",
+    "risk_tramo_idx": 0.66,
+    "frenadas_emergencia_pct": 8.9,
+    "aceleracion_lateral_g": 0.61,
+    "consumo_kwh_km": 1.39,
+    "cav_readiness_score": 3.8,
+    "vehicles_contrib": 279,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k29_9",
+    "risk_tramo_idx": 0.19,
+    "frenadas_emergencia_pct": 11.5,
+    "aceleracion_lateral_g": 0.66,
+    "consumo_kwh_km": 1.23,
+    "cav_readiness_score": 5.4,
+    "vehicles_contrib": 59,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k30_0",
+    "risk_tramo_idx": 0.16,
+    "frenadas_emergencia_pct": 9,
+    "aceleracion_lateral_g": 0.14,
+    "consumo_kwh_km": 3.69,
+    "cav_readiness_score": 8.5,
+    "vehicles_contrib": 256,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k30_1",
+    "risk_tramo_idx": 0.58,
+    "frenadas_emergencia_pct": 2.6,
+    "aceleracion_lateral_g": 0.84,
+    "consumo_kwh_km": 3.12,
+    "cav_readiness_score": 6.9,
+    "vehicles_contrib": 275,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k30_2",
+    "risk_tramo_idx": 0.58,
+    "frenadas_emergencia_pct": 7.5,
+    "aceleracion_lateral_g": 0.16,
+    "consumo_kwh_km": 2.12,
+    "cav_readiness_score": 6.5,
+    "vehicles_contrib": 187,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k30_3",
+    "risk_tramo_idx": 0.67,
+    "frenadas_emergencia_pct": 7.8,
+    "aceleracion_lateral_g": 0.54,
+    "consumo_kwh_km": 1.97,
+    "cav_readiness_score": 5.1,
+    "vehicles_contrib": 146,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k30_4",
+    "risk_tramo_idx": 0.74,
+    "frenadas_emergencia_pct": 5.7,
+    "aceleracion_lateral_g": 0.67,
+    "consumo_kwh_km": 2.11,
+    "cav_readiness_score": 9.3,
+    "vehicles_contrib": 77,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k30_5",
+    "risk_tramo_idx": 0.96,
+    "frenadas_emergencia_pct": 9.3,
+    "aceleracion_lateral_g": 0.79,
+    "consumo_kwh_km": 3.21,
+    "cav_readiness_score": 5.8,
+    "vehicles_contrib": 176,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k30_6",
+    "risk_tramo_idx": 0.56,
+    "frenadas_emergencia_pct": 11.6,
+    "aceleracion_lateral_g": 0.67,
+    "consumo_kwh_km": 2.92,
+    "cav_readiness_score": 3.7,
+    "vehicles_contrib": 62,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k30_7",
+    "risk_tramo_idx": 0.4,
+    "frenadas_emergencia_pct": 11.5,
+    "aceleracion_lateral_g": 0.74,
+    "consumo_kwh_km": 1.68,
+    "cav_readiness_score": 7.2,
+    "vehicles_contrib": 183,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k30_8",
+    "risk_tramo_idx": 0.8,
+    "frenadas_emergencia_pct": 6,
+    "aceleracion_lateral_g": 0.38,
+    "consumo_kwh_km": 1.65,
+    "cav_readiness_score": 3.9,
+    "vehicles_contrib": 119,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k30_9",
+    "risk_tramo_idx": 0.35,
+    "frenadas_emergencia_pct": 2.1,
+    "aceleracion_lateral_g": 0.75,
+    "consumo_kwh_km": 1.46,
+    "cav_readiness_score": 5.4,
+    "vehicles_contrib": 212,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k31_0",
+    "risk_tramo_idx": 0.5,
+    "frenadas_emergencia_pct": 12.2,
+    "aceleracion_lateral_g": 0.18,
+    "consumo_kwh_km": 2.92,
+    "cav_readiness_score": 6.5,
+    "vehicles_contrib": 249,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k31_1",
+    "risk_tramo_idx": 0.19,
+    "frenadas_emergencia_pct": 10.5,
+    "aceleracion_lateral_g": 0.81,
+    "consumo_kwh_km": 3.19,
+    "cav_readiness_score": 9,
+    "vehicles_contrib": 100,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k31_2",
+    "risk_tramo_idx": 0.14,
+    "frenadas_emergencia_pct": 2.2,
+    "aceleracion_lateral_g": 0.54,
+    "consumo_kwh_km": 1.89,
+    "cav_readiness_score": 6.4,
+    "vehicles_contrib": 230,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k31_3",
+    "risk_tramo_idx": 0.95,
+    "frenadas_emergencia_pct": 11.5,
+    "aceleracion_lateral_g": 0.75,
+    "consumo_kwh_km": 1.25,
+    "cav_readiness_score": 7.8,
+    "vehicles_contrib": 260,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k31_4",
+    "risk_tramo_idx": 0.84,
+    "frenadas_emergencia_pct": 10.9,
+    "aceleracion_lateral_g": 0.47,
+    "consumo_kwh_km": 1.41,
+    "cav_readiness_score": 9.8,
+    "vehicles_contrib": 271,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k31_5",
+    "risk_tramo_idx": 0.72,
+    "frenadas_emergencia_pct": 6.8,
+    "aceleracion_lateral_g": 0.62,
+    "consumo_kwh_km": 3.72,
+    "cav_readiness_score": 4,
+    "vehicles_contrib": 146,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k31_6",
+    "risk_tramo_idx": 0.47,
+    "frenadas_emergencia_pct": 7.7,
+    "aceleracion_lateral_g": 0.53,
+    "consumo_kwh_km": 1.97,
+    "cav_readiness_score": 4.9,
+    "vehicles_contrib": 155,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k31_7",
+    "risk_tramo_idx": 0.27,
+    "frenadas_emergencia_pct": 5.4,
+    "aceleracion_lateral_g": 0.68,
+    "consumo_kwh_km": 3.2,
+    "cav_readiness_score": 5.7,
+    "vehicles_contrib": 133,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k31_8",
+    "risk_tramo_idx": 0.25,
+    "frenadas_emergencia_pct": 1.4,
+    "aceleracion_lateral_g": 0.18,
+    "consumo_kwh_km": 2.82,
+    "cav_readiness_score": 5.9,
+    "vehicles_contrib": 219,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k31_9",
+    "risk_tramo_idx": 0.34,
+    "frenadas_emergencia_pct": 4.7,
+    "aceleracion_lateral_g": 0.17,
+    "consumo_kwh_km": 2.19,
+    "cav_readiness_score": 5.9,
+    "vehicles_contrib": 283,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k32_0",
+    "risk_tramo_idx": 0.59,
+    "frenadas_emergencia_pct": 10.1,
+    "aceleracion_lateral_g": 0.31,
+    "consumo_kwh_km": 1.73,
+    "cav_readiness_score": 9.2,
+    "vehicles_contrib": 208,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k32_1",
+    "risk_tramo_idx": 0.73,
+    "frenadas_emergencia_pct": 0.9,
+    "aceleracion_lateral_g": 0.24,
+    "consumo_kwh_km": 1.52,
+    "cav_readiness_score": 7.9,
+    "vehicles_contrib": 183,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k32_2",
+    "risk_tramo_idx": 0.69,
+    "frenadas_emergencia_pct": 4.7,
+    "aceleracion_lateral_g": 0.79,
+    "consumo_kwh_km": 2.8,
+    "cav_readiness_score": 7.2,
+    "vehicles_contrib": 262,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k32_3",
+    "risk_tramo_idx": 0.36,
+    "frenadas_emergencia_pct": 5.4,
+    "aceleracion_lateral_g": 0.29,
+    "consumo_kwh_km": 3.21,
+    "cav_readiness_score": 5.2,
+    "vehicles_contrib": 54,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k32_4",
+    "risk_tramo_idx": 0.94,
+    "frenadas_emergencia_pct": 7,
+    "aceleracion_lateral_g": 0.87,
+    "consumo_kwh_km": 2.87,
+    "cav_readiness_score": 8.6,
+    "vehicles_contrib": 53,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k32_5",
+    "risk_tramo_idx": 0.75,
+    "frenadas_emergencia_pct": 11.5,
+    "aceleracion_lateral_g": 0.38,
+    "consumo_kwh_km": 2.58,
+    "cav_readiness_score": 9.5,
+    "vehicles_contrib": 82,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k32_6",
+    "risk_tramo_idx": 0.6,
+    "frenadas_emergencia_pct": 4.8,
+    "aceleracion_lateral_g": 0.26,
+    "consumo_kwh_km": 1.31,
+    "cav_readiness_score": 8.6,
+    "vehicles_contrib": 64,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k32_7",
+    "risk_tramo_idx": 0.65,
+    "frenadas_emergencia_pct": 4.8,
+    "aceleracion_lateral_g": 0.73,
+    "consumo_kwh_km": 3.72,
+    "cav_readiness_score": 3.1,
+    "vehicles_contrib": 49,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k32_8",
+    "risk_tramo_idx": 0.48,
+    "frenadas_emergencia_pct": 9.4,
+    "aceleracion_lateral_g": 0.63,
+    "consumo_kwh_km": 3.28,
+    "cav_readiness_score": 7.4,
+    "vehicles_contrib": 74,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k32_9",
+    "risk_tramo_idx": 0.33,
+    "frenadas_emergencia_pct": 6,
+    "aceleracion_lateral_g": 0.5,
+    "consumo_kwh_km": 1.96,
+    "cav_readiness_score": 3.4,
+    "vehicles_contrib": 116,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k33_0",
+    "risk_tramo_idx": 0.43,
+    "frenadas_emergencia_pct": 3.4,
+    "aceleracion_lateral_g": 0.55,
+    "consumo_kwh_km": 3.75,
+    "cav_readiness_score": 4.8,
+    "vehicles_contrib": 282,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k33_1",
+    "risk_tramo_idx": 0.77,
+    "frenadas_emergencia_pct": 6,
+    "aceleracion_lateral_g": 0.67,
+    "consumo_kwh_km": 2.76,
+    "cav_readiness_score": 3.5,
+    "vehicles_contrib": 218,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k33_2",
+    "risk_tramo_idx": 0.13,
+    "frenadas_emergencia_pct": 2.4,
+    "aceleracion_lateral_g": 0.3,
+    "consumo_kwh_km": 2.71,
+    "cav_readiness_score": 7.1,
+    "vehicles_contrib": 195,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k33_3",
+    "risk_tramo_idx": 0.22,
+    "frenadas_emergencia_pct": 2.8,
+    "aceleracion_lateral_g": 0.89,
+    "consumo_kwh_km": 3.14,
+    "cav_readiness_score": 7.7,
+    "vehicles_contrib": 74,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k33_4",
+    "risk_tramo_idx": 0.16,
+    "frenadas_emergencia_pct": 6.6,
+    "aceleracion_lateral_g": 0.87,
+    "consumo_kwh_km": 3.31,
+    "cav_readiness_score": 3.9,
+    "vehicles_contrib": 278,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k33_5",
+    "risk_tramo_idx": 0.16,
+    "frenadas_emergencia_pct": 5.7,
+    "aceleracion_lateral_g": 0.62,
+    "consumo_kwh_km": 2.91,
+    "cav_readiness_score": 5.7,
+    "vehicles_contrib": 100,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k33_6",
+    "risk_tramo_idx": 0.86,
+    "frenadas_emergencia_pct": 11.4,
+    "aceleracion_lateral_g": 0.27,
+    "consumo_kwh_km": 1.53,
+    "cav_readiness_score": 6.2,
+    "vehicles_contrib": 228,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k33_7",
+    "risk_tramo_idx": 0.73,
+    "frenadas_emergencia_pct": 5,
+    "aceleracion_lateral_g": 0.64,
+    "consumo_kwh_km": 2.08,
+    "cav_readiness_score": 5.6,
+    "vehicles_contrib": 111,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k33_8",
+    "risk_tramo_idx": 0.53,
+    "frenadas_emergencia_pct": 7.5,
+    "aceleracion_lateral_g": 0.18,
+    "consumo_kwh_km": 3.61,
+    "cav_readiness_score": 3.9,
+    "vehicles_contrib": 146,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k33_9",
+    "risk_tramo_idx": 0.2,
+    "frenadas_emergencia_pct": 8.1,
+    "aceleracion_lateral_g": 0.14,
+    "consumo_kwh_km": 1.78,
+    "cav_readiness_score": 5.9,
+    "vehicles_contrib": 67,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k34_0",
+    "risk_tramo_idx": 0.54,
+    "frenadas_emergencia_pct": 1,
+    "aceleracion_lateral_g": 0.32,
+    "consumo_kwh_km": 2.17,
+    "cav_readiness_score": 8.1,
+    "vehicles_contrib": 281,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k34_1",
+    "risk_tramo_idx": 0.53,
+    "frenadas_emergencia_pct": 8.5,
+    "aceleracion_lateral_g": 0.48,
+    "consumo_kwh_km": 2.32,
+    "cav_readiness_score": 3.6,
+    "vehicles_contrib": 273,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k34_2",
+    "risk_tramo_idx": 0.27,
+    "frenadas_emergencia_pct": 2.9,
+    "aceleracion_lateral_g": 0.79,
+    "consumo_kwh_km": 2.34,
+    "cav_readiness_score": 3.6,
+    "vehicles_contrib": 59,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k34_3",
+    "risk_tramo_idx": 0.49,
+    "frenadas_emergencia_pct": 11.9,
+    "aceleracion_lateral_g": 0.68,
+    "consumo_kwh_km": 2.79,
+    "cav_readiness_score": 5.5,
+    "vehicles_contrib": 103,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k34_4",
+    "risk_tramo_idx": 0.46,
+    "frenadas_emergencia_pct": 2.5,
+    "aceleracion_lateral_g": 0.69,
+    "consumo_kwh_km": 3.65,
+    "cav_readiness_score": 9.4,
+    "vehicles_contrib": 95,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k34_5",
+    "risk_tramo_idx": 0.65,
+    "frenadas_emergencia_pct": 5.6,
+    "aceleracion_lateral_g": 0.45,
+    "consumo_kwh_km": 1.83,
+    "cav_readiness_score": 7.6,
+    "vehicles_contrib": 164,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k34_6",
+    "risk_tramo_idx": 0.67,
+    "frenadas_emergencia_pct": 1.8,
+    "aceleracion_lateral_g": 0.39,
+    "consumo_kwh_km": 1.52,
+    "cav_readiness_score": 7.6,
+    "vehicles_contrib": 100,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k34_7",
+    "risk_tramo_idx": 0.16,
+    "frenadas_emergencia_pct": 12.4,
+    "aceleracion_lateral_g": 0.41,
+    "consumo_kwh_km": 1.71,
+    "cav_readiness_score": 5.5,
+    "vehicles_contrib": 184,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k34_8",
+    "risk_tramo_idx": 0.44,
+    "frenadas_emergencia_pct": 6.6,
+    "aceleracion_lateral_g": 0.88,
+    "consumo_kwh_km": 3.51,
+    "cav_readiness_score": 7.1,
+    "vehicles_contrib": 99,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k34_9",
+    "risk_tramo_idx": 0.66,
+    "frenadas_emergencia_pct": 7.7,
+    "aceleracion_lateral_g": 0.15,
+    "consumo_kwh_km": 2.88,
+    "cav_readiness_score": 3.2,
+    "vehicles_contrib": 90,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k35_0",
+    "risk_tramo_idx": 0.55,
+    "frenadas_emergencia_pct": 1.6,
+    "aceleracion_lateral_g": 0.79,
+    "consumo_kwh_km": 1.94,
+    "cav_readiness_score": 7.4,
+    "vehicles_contrib": 93,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k35_1",
+    "risk_tramo_idx": 0.86,
+    "frenadas_emergencia_pct": 9.5,
+    "aceleracion_lateral_g": 0.57,
+    "consumo_kwh_km": 3.32,
+    "cav_readiness_score": 9.2,
+    "vehicles_contrib": 99,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k35_2",
+    "risk_tramo_idx": 0.69,
+    "frenadas_emergencia_pct": 3.2,
+    "aceleracion_lateral_g": 0.46,
+    "consumo_kwh_km": 3.44,
+    "cav_readiness_score": 7.2,
+    "vehicles_contrib": 120,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k35_3",
+    "risk_tramo_idx": 0.26,
+    "frenadas_emergencia_pct": 11.2,
+    "aceleracion_lateral_g": 0.68,
+    "consumo_kwh_km": 3.4,
+    "cav_readiness_score": 9,
+    "vehicles_contrib": 92,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k35_4",
+    "risk_tramo_idx": 0.18,
+    "frenadas_emergencia_pct": 3.2,
+    "aceleracion_lateral_g": 0.49,
+    "consumo_kwh_km": 3.59,
+    "cav_readiness_score": 8,
+    "vehicles_contrib": 59,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k35_5",
+    "risk_tramo_idx": 0.67,
+    "frenadas_emergencia_pct": 3,
+    "aceleracion_lateral_g": 0.79,
+    "consumo_kwh_km": 1.86,
+    "cav_readiness_score": 3.9,
+    "vehicles_contrib": 211,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k35_6",
+    "risk_tramo_idx": 0.14,
+    "frenadas_emergencia_pct": 1.2,
+    "aceleracion_lateral_g": 0.81,
+    "consumo_kwh_km": 3.16,
+    "cav_readiness_score": 9.1,
+    "vehicles_contrib": 148,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k35_7",
+    "risk_tramo_idx": 0.62,
+    "frenadas_emergencia_pct": 6.3,
+    "aceleracion_lateral_g": 0.44,
+    "consumo_kwh_km": 2.4,
+    "cav_readiness_score": 3.5,
+    "vehicles_contrib": 70,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k35_8",
+    "risk_tramo_idx": 0.93,
+    "frenadas_emergencia_pct": 7.4,
+    "aceleracion_lateral_g": 0.33,
+    "consumo_kwh_km": 3.39,
+    "cav_readiness_score": 6.7,
+    "vehicles_contrib": 48,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k35_9",
+    "risk_tramo_idx": 0.61,
+    "frenadas_emergencia_pct": 1.6,
+    "aceleracion_lateral_g": 0.58,
+    "consumo_kwh_km": 3.09,
+    "cav_readiness_score": 4.1,
+    "vehicles_contrib": 260,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k36_0",
+    "risk_tramo_idx": 0.45,
+    "frenadas_emergencia_pct": 9.8,
+    "aceleracion_lateral_g": 0.82,
+    "consumo_kwh_km": 3.22,
+    "cav_readiness_score": 3.2,
+    "vehicles_contrib": 127,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k36_1",
+    "risk_tramo_idx": 0.67,
+    "frenadas_emergencia_pct": 6.1,
+    "aceleracion_lateral_g": 0.28,
+    "consumo_kwh_km": 2.91,
+    "cav_readiness_score": 5.9,
+    "vehicles_contrib": 146,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k36_2",
+    "risk_tramo_idx": 0.51,
+    "frenadas_emergencia_pct": 6.9,
+    "aceleracion_lateral_g": 0.6,
+    "consumo_kwh_km": 1.66,
+    "cav_readiness_score": 5.1,
+    "vehicles_contrib": 188,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k36_3",
+    "risk_tramo_idx": 0.59,
+    "frenadas_emergencia_pct": 5.9,
+    "aceleracion_lateral_g": 0.61,
+    "consumo_kwh_km": 2.62,
+    "cav_readiness_score": 6.4,
+    "vehicles_contrib": 184,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k36_4",
+    "risk_tramo_idx": 0.93,
+    "frenadas_emergencia_pct": 5.4,
+    "aceleracion_lateral_g": 0.68,
+    "consumo_kwh_km": 3.76,
+    "cav_readiness_score": 7,
+    "vehicles_contrib": 209,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k36_5",
+    "risk_tramo_idx": 0.45,
+    "frenadas_emergencia_pct": 7.3,
+    "aceleracion_lateral_g": 0.22,
+    "consumo_kwh_km": 3.64,
+    "cav_readiness_score": 3.4,
+    "vehicles_contrib": 199,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k36_6",
+    "risk_tramo_idx": 0.95,
+    "frenadas_emergencia_pct": 2.6,
+    "aceleracion_lateral_g": 0.67,
+    "consumo_kwh_km": 1.31,
+    "cav_readiness_score": 3.9,
+    "vehicles_contrib": 177,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k36_7",
+    "risk_tramo_idx": 0.9,
+    "frenadas_emergencia_pct": 2.9,
+    "aceleracion_lateral_g": 0.82,
+    "consumo_kwh_km": 1.63,
+    "cav_readiness_score": 6.8,
+    "vehicles_contrib": 157,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k36_8",
+    "risk_tramo_idx": 0.29,
+    "frenadas_emergencia_pct": 10.8,
+    "aceleracion_lateral_g": 0.26,
+    "consumo_kwh_km": 1.54,
+    "cav_readiness_score": 5.4,
+    "vehicles_contrib": 148,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k36_9",
+    "risk_tramo_idx": 0.18,
+    "frenadas_emergencia_pct": 11.8,
+    "aceleracion_lateral_g": 0.3,
+    "consumo_kwh_km": 3.09,
+    "cav_readiness_score": 8,
+    "vehicles_contrib": 63,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k37_0",
+    "risk_tramo_idx": 0.21,
+    "frenadas_emergencia_pct": 5.1,
+    "aceleracion_lateral_g": 0.87,
+    "consumo_kwh_km": 3.33,
+    "cav_readiness_score": 7.5,
+    "vehicles_contrib": 58,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k37_1",
+    "risk_tramo_idx": 0.14,
+    "frenadas_emergencia_pct": 3.9,
+    "aceleracion_lateral_g": 0.26,
+    "consumo_kwh_km": 1.76,
+    "cav_readiness_score": 8.8,
+    "vehicles_contrib": 228,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k37_2",
+    "risk_tramo_idx": 0.2,
+    "frenadas_emergencia_pct": 8.3,
+    "aceleracion_lateral_g": 0.78,
+    "consumo_kwh_km": 2.52,
+    "cav_readiness_score": 7.7,
+    "vehicles_contrib": 162,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k37_3",
+    "risk_tramo_idx": 0.71,
+    "frenadas_emergencia_pct": 5.5,
+    "aceleracion_lateral_g": 0.5,
+    "consumo_kwh_km": 3.39,
+    "cav_readiness_score": 6,
+    "vehicles_contrib": 70,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k37_4",
+    "risk_tramo_idx": 0.18,
+    "frenadas_emergencia_pct": 1.1,
+    "aceleracion_lateral_g": 0.31,
+    "consumo_kwh_km": 3.11,
+    "cav_readiness_score": 7.6,
+    "vehicles_contrib": 75,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k37_5",
+    "risk_tramo_idx": 0.39,
+    "frenadas_emergencia_pct": 2.6,
+    "aceleracion_lateral_g": 0.79,
+    "consumo_kwh_km": 2.61,
+    "cav_readiness_score": 4.9,
+    "vehicles_contrib": 217,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k37_6",
+    "risk_tramo_idx": 0.85,
+    "frenadas_emergencia_pct": 9.1,
+    "aceleracion_lateral_g": 0.46,
+    "consumo_kwh_km": 2.73,
+    "cav_readiness_score": 5.2,
+    "vehicles_contrib": 199,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k37_7",
+    "risk_tramo_idx": 0.14,
+    "frenadas_emergencia_pct": 8.4,
+    "aceleracion_lateral_g": 0.52,
+    "consumo_kwh_km": 2.52,
+    "cav_readiness_score": 8.4,
+    "vehicles_contrib": 274,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k37_8",
+    "risk_tramo_idx": 0.82,
+    "frenadas_emergencia_pct": 1.1,
+    "aceleracion_lateral_g": 0.4,
+    "consumo_kwh_km": 1.97,
+    "cav_readiness_score": 6.1,
+    "vehicles_contrib": 168,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k37_9",
+    "risk_tramo_idx": 0.36,
+    "frenadas_emergencia_pct": 3.4,
+    "aceleracion_lateral_g": 0.58,
+    "consumo_kwh_km": 2.67,
+    "cav_readiness_score": 8.4,
+    "vehicles_contrib": 234,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k38_0",
+    "risk_tramo_idx": 0.22,
+    "frenadas_emergencia_pct": 3.5,
+    "aceleracion_lateral_g": 0.25,
+    "consumo_kwh_km": 2.99,
+    "cav_readiness_score": 8.6,
+    "vehicles_contrib": 136,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k38_1",
+    "risk_tramo_idx": 0.72,
+    "frenadas_emergencia_pct": 8.6,
+    "aceleracion_lateral_g": 0.42,
+    "consumo_kwh_km": 3.47,
+    "cav_readiness_score": 8.8,
+    "vehicles_contrib": 276,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k38_2",
+    "risk_tramo_idx": 0.66,
+    "frenadas_emergencia_pct": 1,
+    "aceleracion_lateral_g": 0.87,
+    "consumo_kwh_km": 2.85,
+    "cav_readiness_score": 9.2,
+    "vehicles_contrib": 111,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k38_3",
+    "risk_tramo_idx": 0.87,
+    "frenadas_emergencia_pct": 2,
+    "aceleracion_lateral_g": 0.32,
+    "consumo_kwh_km": 3.18,
+    "cav_readiness_score": 6,
+    "vehicles_contrib": 130,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k38_4",
+    "risk_tramo_idx": 0.75,
+    "frenadas_emergencia_pct": 10.1,
+    "aceleracion_lateral_g": 0.63,
+    "consumo_kwh_km": 1.62,
+    "cav_readiness_score": 5.2,
+    "vehicles_contrib": 165,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k38_5",
+    "risk_tramo_idx": 0.81,
+    "frenadas_emergencia_pct": 2.9,
+    "aceleracion_lateral_g": 0.37,
+    "consumo_kwh_km": 2.4,
+    "cav_readiness_score": 7,
+    "vehicles_contrib": 202,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k38_6",
+    "risk_tramo_idx": 0.36,
+    "frenadas_emergencia_pct": 8.4,
+    "aceleracion_lateral_g": 0.72,
+    "consumo_kwh_km": 1.22,
+    "cav_readiness_score": 5.6,
+    "vehicles_contrib": 62,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k38_7",
+    "risk_tramo_idx": 0.27,
+    "frenadas_emergencia_pct": 3.6,
+    "aceleracion_lateral_g": 0.22,
+    "consumo_kwh_km": 1.84,
+    "cav_readiness_score": 7.1,
+    "vehicles_contrib": 221,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k38_8",
+    "risk_tramo_idx": 0.77,
+    "frenadas_emergencia_pct": 2,
+    "aceleracion_lateral_g": 0.87,
+    "consumo_kwh_km": 3.09,
+    "cav_readiness_score": 7.8,
+    "vehicles_contrib": 255,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k38_9",
+    "risk_tramo_idx": 0.81,
+    "frenadas_emergencia_pct": 3.6,
+    "aceleracion_lateral_g": 0.47,
+    "consumo_kwh_km": 3.78,
+    "cav_readiness_score": 7.7,
+    "vehicles_contrib": 150,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k39_0",
+    "risk_tramo_idx": 0.97,
+    "frenadas_emergencia_pct": 9.2,
+    "aceleracion_lateral_g": 0.3,
+    "consumo_kwh_km": 1.46,
+    "cav_readiness_score": 5.6,
+    "vehicles_contrib": 138,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k39_1",
+    "risk_tramo_idx": 0.47,
+    "frenadas_emergencia_pct": 10.7,
+    "aceleracion_lateral_g": 0.18,
+    "consumo_kwh_km": 2.24,
+    "cav_readiness_score": 4.2,
+    "vehicles_contrib": 232,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k39_2",
+    "risk_tramo_idx": 0.44,
+    "frenadas_emergencia_pct": 10.4,
+    "aceleracion_lateral_g": 0.25,
+    "consumo_kwh_km": 3.28,
+    "cav_readiness_score": 6,
+    "vehicles_contrib": 250,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k39_3",
+    "risk_tramo_idx": 0.79,
+    "frenadas_emergencia_pct": 5.4,
+    "aceleracion_lateral_g": 0.52,
+    "consumo_kwh_km": 1.73,
+    "cav_readiness_score": 4.1,
+    "vehicles_contrib": 73,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k39_4",
+    "risk_tramo_idx": 0.41,
+    "frenadas_emergencia_pct": 8.5,
+    "aceleracion_lateral_g": 0.38,
+    "consumo_kwh_km": 2.64,
+    "cav_readiness_score": 9.1,
+    "vehicles_contrib": 227,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k39_5",
+    "risk_tramo_idx": 0.92,
+    "frenadas_emergencia_pct": 3.2,
+    "aceleracion_lateral_g": 0.76,
+    "consumo_kwh_km": 3.11,
+    "cav_readiness_score": 5.4,
+    "vehicles_contrib": 216,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k39_6",
+    "risk_tramo_idx": 0.86,
+    "frenadas_emergencia_pct": 4.2,
+    "aceleracion_lateral_g": 0.45,
+    "consumo_kwh_km": 2.8,
+    "cav_readiness_score": 4.1,
+    "vehicles_contrib": 233,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k39_7",
+    "risk_tramo_idx": 0.49,
+    "frenadas_emergencia_pct": 11.2,
+    "aceleracion_lateral_g": 0.31,
+    "consumo_kwh_km": 1.69,
+    "cav_readiness_score": 3.3,
+    "vehicles_contrib": 221,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k39_8",
+    "risk_tramo_idx": 0.77,
+    "frenadas_emergencia_pct": 1,
+    "aceleracion_lateral_g": 0.6,
+    "consumo_kwh_km": 2.12,
+    "cav_readiness_score": 7.4,
+    "vehicles_contrib": 268,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k39_9",
+    "risk_tramo_idx": 0.77,
+    "frenadas_emergencia_pct": 1.8,
+    "aceleracion_lateral_g": 0.66,
+    "consumo_kwh_km": 3.24,
+    "cav_readiness_score": 7.4,
+    "vehicles_contrib": 279,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k40_0",
+    "risk_tramo_idx": 0.21,
+    "frenadas_emergencia_pct": 3.2,
+    "aceleracion_lateral_g": 0.25,
+    "consumo_kwh_km": 2.64,
+    "cav_readiness_score": 5.4,
+    "vehicles_contrib": 208,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k40_1",
+    "risk_tramo_idx": 0.9,
+    "frenadas_emergencia_pct": 1.1,
+    "aceleracion_lateral_g": 0.25,
+    "consumo_kwh_km": 1.21,
+    "cav_readiness_score": 3.6,
+    "vehicles_contrib": 211,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k40_2",
+    "risk_tramo_idx": 0.55,
+    "frenadas_emergencia_pct": 2.9,
+    "aceleracion_lateral_g": 0.15,
+    "consumo_kwh_km": 3.18,
+    "cav_readiness_score": 5.8,
+    "vehicles_contrib": 180,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k40_3",
+    "risk_tramo_idx": 0.83,
+    "frenadas_emergencia_pct": 7.6,
+    "aceleracion_lateral_g": 0.69,
+    "consumo_kwh_km": 1.29,
+    "cav_readiness_score": 5.2,
+    "vehicles_contrib": 181,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k40_4",
+    "risk_tramo_idx": 0.4,
+    "frenadas_emergencia_pct": 5.7,
+    "aceleracion_lateral_g": 0.63,
+    "consumo_kwh_km": 3.14,
+    "cav_readiness_score": 7.6,
+    "vehicles_contrib": 270,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k40_5",
+    "risk_tramo_idx": 0.89,
+    "frenadas_emergencia_pct": 11.2,
+    "aceleracion_lateral_g": 0.49,
+    "consumo_kwh_km": 1.73,
+    "cav_readiness_score": 7.2,
+    "vehicles_contrib": 270,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k40_6",
+    "risk_tramo_idx": 0.45,
+    "frenadas_emergencia_pct": 10.3,
+    "aceleracion_lateral_g": 0.77,
+    "consumo_kwh_km": 3.69,
+    "cav_readiness_score": 5.5,
+    "vehicles_contrib": 199,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k40_7",
+    "risk_tramo_idx": 0.13,
+    "frenadas_emergencia_pct": 4.8,
+    "aceleracion_lateral_g": 0.74,
+    "consumo_kwh_km": 2.16,
+    "cav_readiness_score": 4.6,
+    "vehicles_contrib": 79,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k40_8",
+    "risk_tramo_idx": 0.9,
+    "frenadas_emergencia_pct": 3.8,
+    "aceleracion_lateral_g": 0.57,
+    "consumo_kwh_km": 2.05,
+    "cav_readiness_score": 9.7,
+    "vehicles_contrib": 101,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k40_9",
+    "risk_tramo_idx": 0.2,
+    "frenadas_emergencia_pct": 5.2,
+    "aceleracion_lateral_g": 0.79,
+    "consumo_kwh_km": 1.59,
+    "cav_readiness_score": 6.1,
+    "vehicles_contrib": 232,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k41_0",
+    "risk_tramo_idx": 0.39,
+    "frenadas_emergencia_pct": 7.6,
+    "aceleracion_lateral_g": 0.28,
+    "consumo_kwh_km": 1.99,
+    "cav_readiness_score": 7.7,
+    "vehicles_contrib": 53,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k41_1",
+    "risk_tramo_idx": 0.94,
+    "frenadas_emergencia_pct": 3.9,
+    "aceleracion_lateral_g": 0.21,
+    "consumo_kwh_km": 3.48,
+    "cav_readiness_score": 4,
+    "vehicles_contrib": 103,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k41_2",
+    "risk_tramo_idx": 0.94,
+    "frenadas_emergencia_pct": 8,
+    "aceleracion_lateral_g": 0.33,
+    "consumo_kwh_km": 3.79,
+    "cav_readiness_score": 6.4,
+    "vehicles_contrib": 172,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k41_3",
+    "risk_tramo_idx": 0.61,
+    "frenadas_emergencia_pct": 5.5,
+    "aceleracion_lateral_g": 0.16,
+    "consumo_kwh_km": 2.16,
+    "cav_readiness_score": 3.3,
+    "vehicles_contrib": 58,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k41_4",
+    "risk_tramo_idx": 0.66,
+    "frenadas_emergencia_pct": 7.2,
+    "aceleracion_lateral_g": 0.53,
+    "consumo_kwh_km": 2.37,
+    "cav_readiness_score": 6.5,
+    "vehicles_contrib": 62,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k41_5",
+    "risk_tramo_idx": 0.51,
+    "frenadas_emergencia_pct": 5.9,
+    "aceleracion_lateral_g": 0.84,
+    "consumo_kwh_km": 3.08,
+    "cav_readiness_score": 9.6,
+    "vehicles_contrib": 254,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k41_6",
+    "risk_tramo_idx": 0.37,
+    "frenadas_emergencia_pct": 4.2,
+    "aceleracion_lateral_g": 0.15,
+    "consumo_kwh_km": 3.5,
+    "cav_readiness_score": 5.7,
+    "vehicles_contrib": 89,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k41_7",
+    "risk_tramo_idx": 0.4,
+    "frenadas_emergencia_pct": 11.8,
+    "aceleracion_lateral_g": 0.21,
+    "consumo_kwh_km": 2.74,
+    "cav_readiness_score": 3.4,
+    "vehicles_contrib": 163,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k41_8",
+    "risk_tramo_idx": 0.7,
+    "frenadas_emergencia_pct": 9.7,
+    "aceleracion_lateral_g": 0.47,
+    "consumo_kwh_km": 2.22,
+    "cav_readiness_score": 3.3,
+    "vehicles_contrib": 274,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k41_9",
+    "risk_tramo_idx": 0.77,
+    "frenadas_emergencia_pct": 2.4,
+    "aceleracion_lateral_g": 0.84,
+    "consumo_kwh_km": 2.27,
+    "cav_readiness_score": 5.7,
+    "vehicles_contrib": 251,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k42_0",
+    "risk_tramo_idx": 0.8,
+    "frenadas_emergencia_pct": 10.9,
+    "aceleracion_lateral_g": 0.36,
+    "consumo_kwh_km": 3.01,
+    "cav_readiness_score": 4.2,
+    "vehicles_contrib": 181,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k42_1",
+    "risk_tramo_idx": 0.8,
+    "frenadas_emergencia_pct": 6.5,
+    "aceleracion_lateral_g": 0.51,
+    "consumo_kwh_km": 1.21,
+    "cav_readiness_score": 3.3,
+    "vehicles_contrib": 274,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k42_2",
+    "risk_tramo_idx": 0.2,
+    "frenadas_emergencia_pct": 11.2,
+    "aceleracion_lateral_g": 0.15,
+    "consumo_kwh_km": 2.81,
+    "cav_readiness_score": 8.2,
+    "vehicles_contrib": 157,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k42_3",
+    "risk_tramo_idx": 0.55,
+    "frenadas_emergencia_pct": 10.1,
+    "aceleracion_lateral_g": 0.23,
+    "consumo_kwh_km": 2.12,
+    "cav_readiness_score": 6.2,
+    "vehicles_contrib": 97,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k42_4",
+    "risk_tramo_idx": 0.17,
+    "frenadas_emergencia_pct": 5.7,
+    "aceleracion_lateral_g": 0.88,
+    "consumo_kwh_km": 3.26,
+    "cav_readiness_score": 5,
+    "vehicles_contrib": 247,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k42_5",
+    "risk_tramo_idx": 0.59,
+    "frenadas_emergencia_pct": 1.1,
+    "aceleracion_lateral_g": 0.86,
+    "consumo_kwh_km": 1.44,
+    "cav_readiness_score": 9.1,
+    "vehicles_contrib": 206,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k42_6",
+    "risk_tramo_idx": 0.5,
+    "frenadas_emergencia_pct": 3.9,
+    "aceleracion_lateral_g": 0.12,
+    "consumo_kwh_km": 2.73,
+    "cav_readiness_score": 3.9,
+    "vehicles_contrib": 121,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k42_7",
+    "risk_tramo_idx": 0.88,
+    "frenadas_emergencia_pct": 7.1,
+    "aceleracion_lateral_g": 0.85,
+    "consumo_kwh_km": 2.45,
+    "cav_readiness_score": 9.5,
+    "vehicles_contrib": 54,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k42_8",
+    "risk_tramo_idx": 0.42,
+    "frenadas_emergencia_pct": 8.1,
+    "aceleracion_lateral_g": 0.61,
+    "consumo_kwh_km": 2.87,
+    "cav_readiness_score": 5.2,
+    "vehicles_contrib": 271,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k42_9",
+    "risk_tramo_idx": 0.22,
+    "frenadas_emergencia_pct": 3.8,
+    "aceleracion_lateral_g": 0.79,
+    "consumo_kwh_km": 1.37,
+    "cav_readiness_score": 9.1,
+    "vehicles_contrib": 261,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k43_0",
+    "risk_tramo_idx": 0.24,
+    "frenadas_emergencia_pct": 2.4,
+    "aceleracion_lateral_g": 0.47,
+    "consumo_kwh_km": 2.71,
+    "cav_readiness_score": 7.1,
+    "vehicles_contrib": 263,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k43_1",
+    "risk_tramo_idx": 0.77,
+    "frenadas_emergencia_pct": 10.5,
+    "aceleracion_lateral_g": 0.52,
+    "consumo_kwh_km": 2.66,
+    "cav_readiness_score": 8.6,
+    "vehicles_contrib": 246,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k43_2",
+    "risk_tramo_idx": 0.65,
+    "frenadas_emergencia_pct": 12.2,
+    "aceleracion_lateral_g": 0.5,
+    "consumo_kwh_km": 2.66,
+    "cav_readiness_score": 9.7,
+    "vehicles_contrib": 91,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k43_3",
+    "risk_tramo_idx": 0.21,
+    "frenadas_emergencia_pct": 6.9,
+    "aceleracion_lateral_g": 0.63,
+    "consumo_kwh_km": 2.77,
+    "cav_readiness_score": 5,
+    "vehicles_contrib": 260,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k43_4",
+    "risk_tramo_idx": 0.19,
+    "frenadas_emergencia_pct": 2.8,
+    "aceleracion_lateral_g": 0.23,
+    "consumo_kwh_km": 2.96,
+    "cav_readiness_score": 9.5,
+    "vehicles_contrib": 105,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k43_5",
+    "risk_tramo_idx": 0.72,
+    "frenadas_emergencia_pct": 4,
+    "aceleracion_lateral_g": 0.14,
+    "consumo_kwh_km": 3.29,
+    "cav_readiness_score": 5.7,
+    "vehicles_contrib": 178,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k43_6",
+    "risk_tramo_idx": 0.18,
+    "frenadas_emergencia_pct": 1,
+    "aceleracion_lateral_g": 0.36,
+    "consumo_kwh_km": 1.9,
+    "cav_readiness_score": 5.7,
+    "vehicles_contrib": 150,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k43_7",
+    "risk_tramo_idx": 0.83,
+    "frenadas_emergencia_pct": 11.4,
+    "aceleracion_lateral_g": 0.66,
+    "consumo_kwh_km": 3.35,
+    "cav_readiness_score": 5.4,
+    "vehicles_contrib": 241,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k43_8",
+    "risk_tramo_idx": 0.73,
+    "frenadas_emergencia_pct": 2.2,
+    "aceleracion_lateral_g": 0.28,
+    "consumo_kwh_km": 2.5,
+    "cav_readiness_score": 6.7,
+    "vehicles_contrib": 203,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k43_9",
+    "risk_tramo_idx": 0.19,
+    "frenadas_emergencia_pct": 7.5,
+    "aceleracion_lateral_g": 0.64,
+    "consumo_kwh_km": 1.4,
+    "cav_readiness_score": 4.1,
+    "vehicles_contrib": 279,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k44_0",
+    "risk_tramo_idx": 0.19,
+    "frenadas_emergencia_pct": 4,
+    "aceleracion_lateral_g": 0.87,
+    "consumo_kwh_km": 1.35,
+    "cav_readiness_score": 6.8,
+    "vehicles_contrib": 203,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k44_1",
+    "risk_tramo_idx": 0.97,
+    "frenadas_emergencia_pct": 7.2,
+    "aceleracion_lateral_g": 0.19,
+    "consumo_kwh_km": 2.07,
+    "cav_readiness_score": 6.7,
+    "vehicles_contrib": 144,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k44_2",
+    "risk_tramo_idx": 0.44,
+    "frenadas_emergencia_pct": 8.4,
+    "aceleracion_lateral_g": 0.64,
+    "consumo_kwh_km": 3.24,
+    "cav_readiness_score": 8.2,
+    "vehicles_contrib": 272,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k44_3",
+    "risk_tramo_idx": 0.44,
+    "frenadas_emergencia_pct": 10.4,
+    "aceleracion_lateral_g": 0.46,
+    "consumo_kwh_km": 3.04,
+    "cav_readiness_score": 8.7,
+    "vehicles_contrib": 202,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k44_4",
+    "risk_tramo_idx": 0.82,
+    "frenadas_emergencia_pct": 3.2,
+    "aceleracion_lateral_g": 0.79,
+    "consumo_kwh_km": 3.25,
+    "cav_readiness_score": 6.1,
+    "vehicles_contrib": 251,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k44_5",
+    "risk_tramo_idx": 0.93,
+    "frenadas_emergencia_pct": 0.9,
+    "aceleracion_lateral_g": 0.26,
+    "consumo_kwh_km": 2.54,
+    "cav_readiness_score": 5.1,
+    "vehicles_contrib": 125,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k44_6",
+    "risk_tramo_idx": 0.97,
+    "frenadas_emergencia_pct": 2.4,
+    "aceleracion_lateral_g": 0.65,
+    "consumo_kwh_km": 2.34,
+    "cav_readiness_score": 4.8,
+    "vehicles_contrib": 170,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k44_7",
+    "risk_tramo_idx": 0.77,
+    "frenadas_emergencia_pct": 11.2,
+    "aceleracion_lateral_g": 0.77,
+    "consumo_kwh_km": 1.58,
+    "cav_readiness_score": 4.4,
+    "vehicles_contrib": 261,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k44_8",
+    "risk_tramo_idx": 0.44,
+    "frenadas_emergencia_pct": 10.9,
+    "aceleracion_lateral_g": 0.85,
+    "consumo_kwh_km": 2.05,
+    "cav_readiness_score": 3.5,
+    "vehicles_contrib": 218,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k44_9",
+    "risk_tramo_idx": 0.19,
+    "frenadas_emergencia_pct": 7.7,
+    "aceleracion_lateral_g": 0.65,
+    "consumo_kwh_km": 2.33,
+    "cav_readiness_score": 5.4,
+    "vehicles_contrib": 264,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k45_0",
+    "risk_tramo_idx": 0.79,
+    "frenadas_emergencia_pct": 7.8,
+    "aceleracion_lateral_g": 0.5,
+    "consumo_kwh_km": 1.43,
+    "cav_readiness_score": 4.9,
+    "vehicles_contrib": 50,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k45_1",
+    "risk_tramo_idx": 0.6,
+    "frenadas_emergencia_pct": 8.5,
+    "aceleracion_lateral_g": 0.6,
+    "consumo_kwh_km": 1.77,
+    "cav_readiness_score": 9.6,
+    "vehicles_contrib": 136,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k45_2",
+    "risk_tramo_idx": 0.48,
+    "frenadas_emergencia_pct": 2.8,
+    "aceleracion_lateral_g": 0.79,
+    "consumo_kwh_km": 2.76,
+    "cav_readiness_score": 6.8,
+    "vehicles_contrib": 150,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k45_3",
+    "risk_tramo_idx": 0.9,
+    "frenadas_emergencia_pct": 11.4,
+    "aceleracion_lateral_g": 0.56,
+    "consumo_kwh_km": 3.11,
+    "cav_readiness_score": 5.4,
+    "vehicles_contrib": 183,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k45_4",
+    "risk_tramo_idx": 0.22,
+    "frenadas_emergencia_pct": 5.7,
+    "aceleracion_lateral_g": 0.14,
+    "consumo_kwh_km": 3.8,
+    "cav_readiness_score": 7,
+    "vehicles_contrib": 165,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k45_5",
+    "risk_tramo_idx": 0.54,
+    "frenadas_emergencia_pct": 5.2,
+    "aceleracion_lateral_g": 0.84,
+    "consumo_kwh_km": 3.63,
+    "cav_readiness_score": 4,
+    "vehicles_contrib": 179,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k45_6",
+    "risk_tramo_idx": 0.13,
+    "frenadas_emergencia_pct": 6.8,
+    "aceleracion_lateral_g": 0.65,
+    "consumo_kwh_km": 2.87,
+    "cav_readiness_score": 6.1,
+    "vehicles_contrib": 102,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k45_7",
+    "risk_tramo_idx": 0.52,
+    "frenadas_emergencia_pct": 1.3,
+    "aceleracion_lateral_g": 0.64,
+    "consumo_kwh_km": 2.3,
+    "cav_readiness_score": 7.3,
+    "vehicles_contrib": 142,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k45_8",
+    "risk_tramo_idx": 0.17,
+    "frenadas_emergencia_pct": 2.7,
+    "aceleracion_lateral_g": 0.29,
+    "consumo_kwh_km": 2.85,
+    "cav_readiness_score": 6.4,
+    "vehicles_contrib": 258,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k45_9",
+    "risk_tramo_idx": 0.22,
+    "frenadas_emergencia_pct": 9.4,
+    "aceleracion_lateral_g": 0.63,
+    "consumo_kwh_km": 3.24,
+    "cav_readiness_score": 5.8,
+    "vehicles_contrib": 224,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k46_0",
+    "risk_tramo_idx": 0.22,
+    "frenadas_emergencia_pct": 1.8,
+    "aceleracion_lateral_g": 0.42,
+    "consumo_kwh_km": 1.51,
+    "cav_readiness_score": 9.8,
+    "vehicles_contrib": 121,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k46_1",
+    "risk_tramo_idx": 0.68,
+    "frenadas_emergencia_pct": 7.8,
+    "aceleracion_lateral_g": 0.62,
+    "consumo_kwh_km": 2.27,
+    "cav_readiness_score": 9,
+    "vehicles_contrib": 189,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k46_2",
+    "risk_tramo_idx": 0.76,
+    "frenadas_emergencia_pct": 3.6,
+    "aceleracion_lateral_g": 0.2,
+    "consumo_kwh_km": 3.38,
+    "cav_readiness_score": 7.3,
+    "vehicles_contrib": 78,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k46_3",
+    "risk_tramo_idx": 0.62,
+    "frenadas_emergencia_pct": 5.3,
+    "aceleracion_lateral_g": 0.63,
+    "consumo_kwh_km": 2.2,
+    "cav_readiness_score": 6.9,
+    "vehicles_contrib": 74,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k46_4",
+    "risk_tramo_idx": 0.95,
+    "frenadas_emergencia_pct": 4.1,
+    "aceleracion_lateral_g": 0.89,
+    "consumo_kwh_km": 2.69,
+    "cav_readiness_score": 7.3,
+    "vehicles_contrib": 68,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k46_5",
+    "risk_tramo_idx": 0.44,
+    "frenadas_emergencia_pct": 4.9,
+    "aceleracion_lateral_g": 0.16,
+    "consumo_kwh_km": 2.73,
+    "cav_readiness_score": 4.4,
+    "vehicles_contrib": 279,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k46_6",
+    "risk_tramo_idx": 0.37,
+    "frenadas_emergencia_pct": 9.1,
+    "aceleracion_lateral_g": 0.87,
+    "consumo_kwh_km": 1.68,
+    "cav_readiness_score": 5.7,
+    "vehicles_contrib": 63,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k46_7",
+    "risk_tramo_idx": 0.87,
+    "frenadas_emergencia_pct": 4.2,
+    "aceleracion_lateral_g": 0.43,
+    "consumo_kwh_km": 2.14,
+    "cav_readiness_score": 3.4,
+    "vehicles_contrib": 105,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k46_8",
+    "risk_tramo_idx": 0.31,
+    "frenadas_emergencia_pct": 7.4,
+    "aceleracion_lateral_g": 0.79,
+    "consumo_kwh_km": 2.07,
+    "cav_readiness_score": 6.3,
+    "vehicles_contrib": 136,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k46_9",
+    "risk_tramo_idx": 0.95,
+    "frenadas_emergencia_pct": 6.3,
+    "aceleracion_lateral_g": 0.72,
+    "consumo_kwh_km": 1.27,
+    "cav_readiness_score": 6.7,
+    "vehicles_contrib": 282,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k47_0",
+    "risk_tramo_idx": 0.13,
+    "frenadas_emergencia_pct": 8.5,
+    "aceleracion_lateral_g": 0.56,
+    "consumo_kwh_km": 1.26,
+    "cav_readiness_score": 4.6,
+    "vehicles_contrib": 245,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k47_1",
+    "risk_tramo_idx": 0.95,
+    "frenadas_emergencia_pct": 11.7,
+    "aceleracion_lateral_g": 0.69,
+    "consumo_kwh_km": 3.36,
+    "cav_readiness_score": 9.6,
+    "vehicles_contrib": 152,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k47_2",
+    "risk_tramo_idx": 0.16,
+    "frenadas_emergencia_pct": 9.3,
+    "aceleracion_lateral_g": 0.8,
+    "consumo_kwh_km": 1.91,
+    "cav_readiness_score": 9.2,
+    "vehicles_contrib": 231,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k47_3",
+    "risk_tramo_idx": 0.89,
+    "frenadas_emergencia_pct": 3.3,
+    "aceleracion_lateral_g": 0.43,
+    "consumo_kwh_km": 2.55,
+    "cav_readiness_score": 7.9,
+    "vehicles_contrib": 72,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k47_4",
+    "risk_tramo_idx": 0.57,
+    "frenadas_emergencia_pct": 1.2,
+    "aceleracion_lateral_g": 0.37,
+    "consumo_kwh_km": 1.98,
+    "cav_readiness_score": 6.7,
+    "vehicles_contrib": 71,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k47_5",
+    "risk_tramo_idx": 0.97,
+    "frenadas_emergencia_pct": 3.8,
+    "aceleracion_lateral_g": 0.63,
+    "consumo_kwh_km": 3.65,
+    "cav_readiness_score": 8.9,
+    "vehicles_contrib": 184,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k47_6",
+    "risk_tramo_idx": 0.18,
+    "frenadas_emergencia_pct": 7.7,
+    "aceleracion_lateral_g": 0.74,
+    "consumo_kwh_km": 1.87,
+    "cav_readiness_score": 4,
+    "vehicles_contrib": 91,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k47_7",
+    "risk_tramo_idx": 0.6,
+    "frenadas_emergencia_pct": 1.4,
+    "aceleracion_lateral_g": 0.71,
+    "consumo_kwh_km": 2.32,
+    "cav_readiness_score": 8.4,
+    "vehicles_contrib": 129,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k47_8",
+    "risk_tramo_idx": 0.95,
+    "frenadas_emergencia_pct": 6.6,
+    "aceleracion_lateral_g": 0.73,
+    "consumo_kwh_km": 3.47,
+    "cav_readiness_score": 3.9,
+    "vehicles_contrib": 57,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k47_9",
+    "risk_tramo_idx": 0.57,
+    "frenadas_emergencia_pct": 7.7,
+    "aceleracion_lateral_g": 0.46,
+    "consumo_kwh_km": 3.39,
+    "cav_readiness_score": 8.4,
+    "vehicles_contrib": 251,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k48_0",
+    "risk_tramo_idx": 0.66,
+    "frenadas_emergencia_pct": 4.7,
+    "aceleracion_lateral_g": 0.75,
+    "consumo_kwh_km": 1.68,
+    "cav_readiness_score": 4.9,
+    "vehicles_contrib": 227,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k48_1",
+    "risk_tramo_idx": 0.72,
+    "frenadas_emergencia_pct": 9.7,
+    "aceleracion_lateral_g": 0.21,
+    "consumo_kwh_km": 3.29,
+    "cav_readiness_score": 9,
+    "vehicles_contrib": 246,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k48_2",
+    "risk_tramo_idx": 0.51,
+    "frenadas_emergencia_pct": 2,
+    "aceleracion_lateral_g": 0.54,
+    "consumo_kwh_km": 2.39,
+    "cav_readiness_score": 9.4,
+    "vehicles_contrib": 150,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k48_3",
+    "risk_tramo_idx": 0.66,
+    "frenadas_emergencia_pct": 1.7,
+    "aceleracion_lateral_g": 0.12,
+    "consumo_kwh_km": 2.46,
+    "cav_readiness_score": 4.1,
+    "vehicles_contrib": 114,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k48_4",
+    "risk_tramo_idx": 0.62,
+    "frenadas_emergencia_pct": 9.2,
+    "aceleracion_lateral_g": 0.37,
+    "consumo_kwh_km": 1.55,
+    "cav_readiness_score": 6.2,
+    "vehicles_contrib": 285,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k48_5",
+    "risk_tramo_idx": 0.89,
+    "frenadas_emergencia_pct": 6.5,
+    "aceleracion_lateral_g": 0.4,
+    "consumo_kwh_km": 1.41,
+    "cav_readiness_score": 9.7,
+    "vehicles_contrib": 141,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k48_6",
+    "risk_tramo_idx": 0.16,
+    "frenadas_emergencia_pct": 8.8,
+    "aceleracion_lateral_g": 0.43,
+    "consumo_kwh_km": 3.09,
+    "cav_readiness_score": 6.3,
+    "vehicles_contrib": 202,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k48_7",
+    "risk_tramo_idx": 0.36,
+    "frenadas_emergencia_pct": 5.8,
+    "aceleracion_lateral_g": 0.66,
+    "consumo_kwh_km": 2.49,
+    "cav_readiness_score": 8.9,
+    "vehicles_contrib": 249,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k48_8",
+    "risk_tramo_idx": 0.94,
+    "frenadas_emergencia_pct": 3.7,
+    "aceleracion_lateral_g": 0.42,
+    "consumo_kwh_km": 2.34,
+    "cav_readiness_score": 7,
+    "vehicles_contrib": 281,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k48_9",
+    "risk_tramo_idx": 0.89,
+    "frenadas_emergencia_pct": 10.3,
+    "aceleracion_lateral_g": 0.47,
+    "consumo_kwh_km": 3.1,
+    "cav_readiness_score": 5.6,
+    "vehicles_contrib": 111,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k49_0",
+    "risk_tramo_idx": 0.51,
+    "frenadas_emergencia_pct": 10.1,
+    "aceleracion_lateral_g": 0.3,
+    "consumo_kwh_km": 3.19,
+    "cav_readiness_score": 5,
+    "vehicles_contrib": 95,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k49_1",
+    "risk_tramo_idx": 0.65,
+    "frenadas_emergencia_pct": 8.9,
+    "aceleracion_lateral_g": 0.41,
+    "consumo_kwh_km": 1.61,
+    "cav_readiness_score": 4.5,
+    "vehicles_contrib": 221,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k49_2",
+    "risk_tramo_idx": 0.36,
+    "frenadas_emergencia_pct": 4,
+    "aceleracion_lateral_g": 0.29,
+    "consumo_kwh_km": 2.79,
+    "cav_readiness_score": 8.2,
+    "vehicles_contrib": 98,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k49_3",
+    "risk_tramo_idx": 0.28,
+    "frenadas_emergencia_pct": 7.6,
+    "aceleracion_lateral_g": 0.18,
+    "consumo_kwh_km": 1.55,
+    "cav_readiness_score": 5.7,
+    "vehicles_contrib": 148,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k49_4",
+    "risk_tramo_idx": 0.52,
+    "frenadas_emergencia_pct": 5,
+    "aceleracion_lateral_g": 0.58,
+    "consumo_kwh_km": 3.15,
+    "cav_readiness_score": 6.5,
+    "vehicles_contrib": 262,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k49_5",
+    "risk_tramo_idx": 0.42,
+    "frenadas_emergencia_pct": 1.9,
+    "aceleracion_lateral_g": 0.63,
+    "consumo_kwh_km": 2.91,
+    "cav_readiness_score": 6.4,
+    "vehicles_contrib": 228,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k49_6",
+    "risk_tramo_idx": 0.62,
+    "frenadas_emergencia_pct": 11.4,
+    "aceleracion_lateral_g": 0.6,
+    "consumo_kwh_km": 3.69,
+    "cav_readiness_score": 7,
+    "vehicles_contrib": 234,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k49_7",
+    "risk_tramo_idx": 0.19,
+    "frenadas_emergencia_pct": 2.4,
+    "aceleracion_lateral_g": 0.48,
+    "consumo_kwh_km": 1.38,
+    "cav_readiness_score": 8.9,
+    "vehicles_contrib": 103,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k49_8",
+    "risk_tramo_idx": 0.96,
+    "frenadas_emergencia_pct": 11.8,
+    "aceleracion_lateral_g": 0.41,
+    "consumo_kwh_km": 1.35,
+    "cav_readiness_score": 9.7,
+    "vehicles_contrib": 93,
+    "timestamp_window": "2026-03-12_7d"
+  },
+  {
+    "geohash_tramo": "cv35_k49_9",
+    "risk_tramo_idx": 0.97,
+    "frenadas_emergencia_pct": 6,
+    "aceleracion_lateral_g": 0.78,
+    "consumo_kwh_km": 1.93,
+    "cav_readiness_score": 5.8,
+    "vehicles_contrib": 205,
+    "timestamp_window": "2026-03-12_7d"
+  }
+]
